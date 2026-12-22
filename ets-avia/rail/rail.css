@@ -1,0 +1,136 @@
+/*
+ * ETS AVIA: rail page (/rail). Replaces the old "רכבות יפן" link to the yoniw1.wixsite.com draft.
+ * Builds on tokens.css + site.css. No hard-coded hex: every color is a token.
+ * One idea runs the page: Europe you book yourself in AVIA NET, everything else goes through the office.
+ */
+
+/* ---------- Shared with carrier / groups / avia-net ---------- */
+.crumbs { padding-top: 18px; font-size: var(--text-caption); color: var(--on-dark-3); }
+.crumbs ol { display: flex; flex-wrap: wrap; gap: 4px 8px; list-style: none; margin: 0; padding: 0; }
+.crumbs li + li::before { content: "/"; margin-inline-end: 8px; color: var(--line-dark-strong); }
+.crumbs a { color: var(--on-dark-2); display: inline-flex; min-height: var(--tap-min); align-items: center; }
+.crumbs a:hover { color: var(--gold-500); }
+.crumbs [aria-current] { display: inline-flex; min-height: var(--tap-min); align-items: center; color: var(--on-dark); }
+.pill {
+  display: inline-flex; align-items: center; gap: 8px; margin-bottom: 16px;
+  border: 1px solid var(--line-dark-strong); border-radius: var(--radius-pill);
+  padding: 6px 14px 6px 12px; font-size: var(--text-label); color: var(--on-dark);
+}
+section[id] { scroll-margin-top: 24px; }
+.split { display: grid; gap: 28px; }
+@media (min-width: 1024px) { .split { grid-template-columns: 4fr 8fr; gap: 40px; align-items: start; } }
+
+/* ---------- Hero ---------- */
+.r-hero .wrap { padding-top: 0; padding-bottom: 44px; }
+@media (min-width: 1024px) { .r-hero .wrap { padding-bottom: 76px; } }
+.r-hero .hero-grid { margin-top: 18px; }
+@media (min-width: 1024px) {
+  .r-hero .hero-grid { margin-top: 36px; align-items: center; }
+  .r-hero .board { grid-column: span 5; }
+}
+
+/* Hero picture: a departures board where the "platform" column is who books it. Shown on phones too. */
+.board {
+  margin: 0; min-width: 0; background: var(--navy-950); border: 1px solid var(--line-dark-strong);
+  border-radius: var(--radius-card); overflow: hidden; box-shadow: 0 28px 60px rgba(0, 0, 0, 0.35);
+}
+.board-head {
+  display: flex; align-items: center; gap: 10px; padding: 12px 16px;
+  border-bottom: 1px solid var(--line-dark-strong); color: var(--on-dark-3); font-size: var(--text-mono);
+}
+.board-head .mono { letter-spacing: var(--tracking-mono); direction: ltr; }
+.board-head .clock { margin-inline-start: auto; color: var(--gold-500); font-family: var(--font-mono); direction: ltr; }
+.board table { width: 100%; border-collapse: collapse; }
+.board th {
+  text-align: right; font-weight: 600; font-size: var(--text-mono); letter-spacing: 0.08em; color: var(--on-dark-3);
+  padding: 10px 12px; border-bottom: 1px solid var(--line-dark);
+}
+.board td { padding: 13px 12px; border-bottom: 1px solid var(--line-dark); vertical-align: middle; }
+.board tr:last-child td { border-bottom: 0; }
+.board th:first-child, .board td:first-child { padding-inline-start: 16px; }
+.board th:last-child, .board td:last-child { padding-inline-end: 16px; }
+.board .rg { color: var(--on-dark); font-weight: 700; font-size: var(--text-body-s); }
+.board .rg small { display: block; font-weight: 400; color: var(--on-dark-3); font-size: var(--text-caption); }
+.board .code { font-family: var(--font-mono); color: var(--gold-500); font-size: var(--text-caption); direction: ltr; white-space: nowrap; }
+.how {
+  display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;
+  font-size: var(--text-caption); font-weight: 600; padding: 3px 10px; border-radius: var(--radius-pill);
+}
+.how.self { background: var(--gold-500); color: var(--navy-950); }
+.how.office { border: 1px solid var(--line-dark-strong); color: var(--on-dark); }
+.board-foot { padding: 11px 16px; border-top: 1px solid var(--line-dark-strong); font-size: var(--text-caption); color: var(--on-dark-3); }
+
+/* ---------- Two paths ---------- */
+.paths { display: grid; gap: var(--space-4); }
+@media (min-width: 768px) { .paths { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; } }
+.path {
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-card);
+  padding: 24px 22px; display: flex; flex-direction: column;
+}
+@media (min-width: 1024px) { .path { padding: 34px 32px; } }
+.path.office { background: var(--surface-tint); }
+.path .tagline { font-family: var(--font-mono); font-size: var(--text-mono); letter-spacing: var(--tracking-mono); color: var(--gold-700); direction: ltr; text-align: right; }
+.path h3 { font-size: var(--text-display-s); line-height: var(--lh-display-s); color: var(--navy-900); margin: 10px 0 8px; }
+.path > p { color: var(--ink-2); line-height: 1.6; }
+.path ul { margin: 18px 0 22px; border-top: 1px solid var(--line); }
+.path li { display: grid; grid-template-columns: 20px minmax(0, 1fr); gap: 10px; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: var(--text-body-s); line-height: 1.5; }
+.path li svg { margin-top: 3px; }
+.path li small { display: block; color: var(--ink-2); font-size: var(--text-caption); margin-top: 2px; }
+.path .act { margin-top: auto; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.btn-navy { background: var(--navy-900); color: var(--on-dark); }
+.btn-navy:hover { background: var(--navy-800); color: var(--on-dark); }
+.btn-line { border-color: var(--navy-900); color: var(--navy-900); font-weight: 600; }
+.btn-line:hover { background: var(--navy-900); color: var(--on-dark); }
+
+/* ---------- Registration walkthrough: the one field everyone gets wrong ---------- */
+.setup { display: grid; gap: 28px; }
+@media (min-width: 1024px) { .setup { grid-template-columns: 5fr 7fr; gap: 56px; align-items: center; } }
+.setup .steps li { align-items: flex-start; }
+.mock {
+  background: var(--surface); color: var(--ink); border-radius: var(--radius-card); overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3); margin: 0;
+}
+.mock-bar { display: flex; align-items: center; gap: 8px; padding: 10px 16px; background: var(--surface-tint); border-bottom: 1px solid var(--line); font-size: var(--text-mono); color: var(--ink-2); }
+.mock-bar .mono { letter-spacing: var(--tracking-mono); direction: ltr; margin-inline-start: auto; }
+.mock-body { padding: 18px 16px 8px; display: grid; gap: 14px; direction: ltr; text-align: left; }
+@media (min-width: 768px) { .mock-body { padding: 24px 24px 12px; } }
+.mf { display: grid; gap: 6px; }
+.mf .lbl { font-size: var(--text-label); font-weight: 600; color: var(--ink); }
+.mf .val {
+  min-height: 44px; display: flex; align-items: center; padding: 0 12px; background: var(--surface);
+  border: 1px solid var(--line-field); border-radius: var(--radius-control); font-size: var(--text-body-s);
+}
+.mf.key .val { border: 2px solid var(--gold-700); background: color-mix(in srgb, var(--gold-500) 9%, var(--surface)); }
+.mf .note { direction: rtl; text-align: right; font-size: var(--text-caption); color: var(--ink-2); display: flex; gap: 6px; align-items: flex-start; }
+.mf.key .note { color: var(--gold-800); font-weight: 600; }
+.mf .note svg { flex: none; margin-top: 2px; }
+.mock-foot { direction: rtl; padding: 12px 16px; border-top: 1px solid var(--line); font-size: var(--text-caption); color: var(--ink-2); }
+@media (min-width: 768px) { .mock-foot { padding: 12px 24px; } }
+
+/* ---------- Request form additions ---------- */
+.signup .what { margin-top: 4px; }
+.signup .what li { display: flex; gap: 10px; align-items: flex-start; padding: 10px 0; border-bottom: 1px solid var(--line-dark); color: var(--on-dark-2); font-size: var(--text-body-s); }
+.signup .what li:first-child { border-top: 1px solid var(--line-dark); }
+.signup .what svg { flex: none; margin-top: 4px; }
+.signup .contact-list { margin-top: 24px; }
+.opt { font-weight: 400; color: var(--ink-2); font-size: var(--text-caption); }
+.field select, .field textarea { width: 100%; padding: 0 14px; }
+.field textarea { padding: 12px 14px; min-height: 96px; resize: vertical; }
+.chips-err { font-size: var(--text-caption); color: var(--error); font-weight: 600; margin-top: 8px; }
+fieldset[aria-invalid="true"] .chip span { border-color: var(--error); }
+.reroute {
+  display: flex; gap: 10px; align-items: flex-start; padding: 12px 14px; border-radius: var(--radius-control);
+  background: var(--success-bg); color: var(--success); font-size: var(--text-label); line-height: 1.5;
+}
+.reroute[hidden] { display: none; }
+.reroute svg { flex: none; margin-top: 2px; }
+.reroute a { color: var(--success); font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+.form-done ol { margin: 12px 0 0; padding-inline-start: 20px; color: var(--ink-2); list-style: decimal; }
+.form-done ol li { padding: 3px 0; }
+
+/* ---------- Other services ---------- */
+.services-wrap { padding-bottom: 8px; }
+
+/* Proof bar: brand names instead of numbers. Smaller on phones so they fit one line. */
+.proof dd.name { font-size: 21px; line-height: 1.2; }
+@media (min-width: 1024px) { .proof dd.name { font-size: 30px; } }

@@ -1,0 +1,71 @@
+/*
+ * ETS AVIA: newsletter page (/newsletter), "ניוזלטר לסוכנים".
+ * Builds on tokens.css + site.css (+ the shared block below, same as faq.css). No hard-coded hex.
+ * One idea runs the page: pick your topics, and watch the issue you will get change beside the form.
+ */
+
+/* ---------- Shared with the other inner pages ---------- */
+.crumbs { padding-top: 18px; font-size: var(--text-caption); color: var(--on-dark-3); }
+.crumbs ol { display: flex; flex-wrap: wrap; gap: 4px 8px; }
+.crumbs li + li::before { content: "/"; margin-inline-end: 8px; color: var(--line-dark-strong); }
+.crumbs a { color: var(--on-dark-2); display: inline-flex; min-height: var(--tap-min); align-items: center; }
+.crumbs a:hover { color: var(--gold-500); }
+.crumbs [aria-current] { display: inline-flex; min-height: var(--tap-min); align-items: center; color: var(--on-dark); }
+section[id] { scroll-margin-top: 24px; }
+.services-wrap { padding-bottom: 8px; }
+
+/* ---------- Hero: form on one side, the issue on the other ---------- */
+.p-hero .wrap { padding-top: 0; padding-bottom: 44px; }
+.p-hero .hero-grid { margin-top: 18px; }
+.p-hero .hero-copy, .p-hero .issue { min-width: 0; }
+@media (min-width: 1024px) {
+  .p-hero .wrap { padding-bottom: 76px; }
+  .p-hero .hero-grid { margin-top: 28px; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 56px; align-items: start; }
+  .p-hero .hero-copy, .p-hero .issue { grid-column: auto; }
+  .p-hero h1 { font-size: var(--text-display-l); line-height: var(--lh-display-l); }
+  .p-hero .lead { margin-bottom: 28px; }
+}
+.p-hero .form { padding-block: 26px 24px; }
+.p-hero .form :focus-visible { outline-color: var(--focus-on-light); }
+.field.opt label span { font-weight: 400; color: var(--ink-2); }
+
+/* Consent: a real, visible box. Never ticked in advance. */
+.consent { display: grid; grid-template-columns: 24px minmax(0, 1fr); gap: 12px; align-items: start; min-height: var(--tap-min); font-size: var(--text-body-s); line-height: 1.5; cursor: pointer; }
+.consent input { width: 24px; height: 24px; min-height: 0; margin: 0; accent-color: var(--navy-900); }
+.consent input[aria-invalid="true"] { outline: 2px solid var(--error); outline-offset: 2px; }
+.form .err { font-size: var(--text-caption); color: var(--error); font-weight: 600; }
+.chips + .err { display: block; margin-top: 8px; }
+.err[hidden] { display: none; }
+
+/* ---------- The issue ---------- */
+.issue { margin: 0; background: var(--surface); color: var(--ink); border-radius: var(--radius-card); overflow: hidden; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35); }
+.issue .env { background: var(--surface-tint); padding: 16px 22px; display: grid; gap: 4px; font-size: var(--text-label); color: var(--ink-2); }
+.issue .env b { color: var(--ink); font-size: var(--text-body); line-height: 1.4; }
+.issue .mast { padding: 20px 22px 0; display: flex; align-items: baseline; justify-content: space-between; gap: 12px; font-size: var(--text-caption); color: var(--ink-2); }
+.issue .mast .nm { direction: ltr; font-family: var(--font-display); font-size: 22px; color: var(--navy-900); }
+.issue .items { padding: 8px 22px 0; }
+.issue .items li { padding: 16px 0; border-bottom: 1px solid var(--line); }
+.issue .items li[hidden] { display: none; }
+.issue .items .tp { font-size: var(--text-caption); font-weight: 600; color: var(--gold-700); }
+.issue .items h3 { font-size: 20px; line-height: 1.3; color: var(--navy-900); margin: 3px 0 4px; }
+.issue .items p { font-size: var(--text-body-s); color: var(--ink-2); }
+.issue .none { padding: 28px 22px; color: var(--ink-2); }
+.issue .none[hidden] { display: none; }
+.issue .out { padding: 14px 22px 18px; font-size: var(--text-caption); color: var(--ink-2); }
+.issue figcaption { background: var(--navy-800); color: var(--on-dark-2); padding: 12px 22px; font-size: var(--text-caption); }
+@media (prefers-reduced-motion: no-preference) {
+  .issue .items li.in { animation: item-in 220ms cubic-bezier(0.23, 1, 0.32, 1); }
+  @keyframes item-in { from { opacity: 0; transform: translateY(6px); } }
+}
+
+/* ---------- Promises ---------- */
+.promise { display: grid; margin-top: 28px; border-top: 2px solid var(--navy-900); }
+.promise li { padding: 22px 0; border-bottom: 1px solid var(--line); color: var(--ink-2); }
+.promise h3 { font-size: var(--text-heading); line-height: var(--lh-heading); color: var(--navy-900); margin-bottom: 6px; }
+@media (min-width: 768px) {
+  .promise { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; }
+  .promise li { border-bottom: 0; }
+}
+
+.btn-outline { border: 1px solid var(--line-field); color: var(--navy-900); font-weight: 600; background: var(--surface); }
+.btn-outline:hover { border-color: var(--navy-900); color: var(--navy-900); }

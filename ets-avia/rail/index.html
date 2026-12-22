@@ -1,0 +1,651 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ETS Avia rail page</title>
+  <meta name="claude:search" content="The ETS Avia rail page (/rail), in Hebrew, right to left. It replaces the broken 'רכבות יפן' link to the old Wix draft. Navy and gold hero with a departures board showing who books each region: Europe self-service through Rail Europe in AVIA NET, Japan, China, the US and Canada through the office. Two-path cards, an annotated Rail Europe registration mock-up for the Agency name field, a rail quote request form with validation that points Europe requests back to AVIA NET, FAQ and links to other services. Same design tokens as the home, carrier, groups and AVIA NET pages.">
+  <meta name="description" content="רכבות בעולם לסוכני נסיעות: Rail Europe ישירות ב-AVIA NET, ורכבות ביפן, בסין, בארה״ב ובקנדה דרך צוות ETS AVIA. בקשת הצעה בטופס אחד.">
+  <link rel="canonical" href="https://www.ets-avia.com/rail">
+  <meta property="og:site_name" content="ETS AVIA">
+  <meta property="og:title" content="רכבות בעולם לסוכני נסיעות | ETS AVIA">
+  <meta property="og:locale" content="he_IL">
+  <meta name="theme-color" content="#0B2436">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Suez+One&family=Assistant:wght@300;400;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="../tokens.css">
+  <link rel="stylesheet" href="../site.css">
+  <link rel="stylesheet" href="rail.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      { "@type": "BreadcrumbList", "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "ETS AVIA", "item": "https://www.ets-avia.com/" },
+        { "@type": "ListItem", "position": 2, "name": "רכבות בעולם", "item": "https://www.ets-avia.com/rail" } ] },
+      { "@type": "Service", "name": "כרטיסי רכבת לסוכני נסיעות", "serviceType": "Rail ticketing",
+        "areaServed": ["Europe", "Japan", "China", "United States", "Canada"],
+        "audience": { "@type": "BusinessAudience", "audienceType": "סוכני נסיעות" },
+        "provider": { "@type": "TravelAgency", "name": "ETS AVIA", "url": "https://www.ets-avia.com/", "telephone": "+972-3-5269654" } }
+    ]
+  }
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">דילוג לתוכן הראשי</a>
+
+<div class="utility">
+  <div class="wrap">
+    <span class="tag mono ltr">SINCE 1994 · OPHIR GROUP</span>
+    <div class="end">
+      <span class="item">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--gold-500)" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 6v6l4 2"/><circle cx="12" cy="12" r="9"/></svg>
+        א׳–ה׳ <span class="ltr">09:00–17:00</span>
+      </span>
+      <a class="item phone" href="tel:+97235269654">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--gold-500)" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 5c0 8.3 6.7 15 15 15l2-3.2-4.3-2.4-2.3 2.3a15 15 0 0 1-5.1-5.1l2.3-2.3L9.2 5H4z"/></svg>
+        <span class="ltr">03-5269654</span>
+      </a>
+      <a class="btn btn-wa" href="#" data-todo="קישור wa.me למספר הוואטסאפ לסוכנים">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>
+        וואטסאפ
+      </a>
+    </div>
+  </div>
+</div>
+
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="ETS AVIA — עמוד הבית">ETS <b>AVIA</b></a>
+    <nav class="nav" aria-label="ראשי">
+      <ul>
+        <li><a href="/airlines">חברות תעופה</a></li>
+        <li><a href="/groups">קבוצות</a></li>
+        <li><a href="/rail" aria-current="page">רכבות בעולם</a></li>
+        <li><a href="/private-flights">טיסות פרטיות</a></li>
+        <li><a href="/lounges">טרקליני VIP</a></li>
+        <li><a href="/tours">טיולים מאורגנים</a></li>
+        <li><a href="/about">אודות</a></li>
+      </ul>
+    </nav>
+    <div class="header-cta">
+      <a class="login" href="#" data-todo="כתובת מסך הכניסה של AVIA NET">כניסה ל-AVIA NET</a>
+      <a class="btn btn-primary" href="/avia-net#signup">פתיחת חשבון סוכן</a>
+    </div>
+    <div class="header-mobile">
+      <a class="icon-btn call" href="tel:+97235269654" aria-label="התקשרו: 03-5269654">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--gold-500)" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 5c0 8.3 6.7 15 15 15l2-3.2-4.3-2.4-2.3 2.3a15 15 0 0 1-5.1-5.1l2.3-2.3L9.2 5H4z"/></svg>
+      </a>
+      <button class="icon-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="תפריט" id="menu-btn">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="menu" id="menu" hidden>
+    <nav aria-label="ראשי (נייד)">
+      <ul>
+        <li><a href="/airlines">חברות תעופה</a></li>
+        <li><a href="/groups">קבוצות</a></li>
+        <li><a href="/rail" aria-current="page">רכבות בעולם</a></li>
+        <li><a href="/private-flights">טיסות פרטיות</a></li>
+        <li><a href="/lounges">טרקליני VIP</a></li>
+        <li><a href="/tours">טיולים מאורגנים</a></li>
+        <li><a href="/about">אודות</a></li>
+      </ul>
+    </nav>
+    <div class="menu-cta">
+      <a class="btn btn-primary btn-lg" href="#request">בקשת הצעה לרכבת</a>
+      <a class="btn btn-ghost btn-lg" href="#" data-todo="כתובת מסך הכניסה של AVIA NET">כניסה ל-AVIA NET</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero r-hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="פירורי לחם">
+        <ol>
+          <li><a href="/">ראשי</a></li>
+          <li><span aria-current="page">רכבות בעולם</span></li>
+        </ol>
+      </nav>
+
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="pill">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-500)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M9 21l-2-4M15 21l2-4"/><path d="M9 14h.01M15 14h.01"/></svg>
+            רכבות לסוכני נסיעות
+          </span>
+          <h1 id="hero-title">רכבות בעולם: <em>אירופה בעצמכם</em>, כל השאר דרכנו</h1>
+          <p class="lead">Rail Europe זמינה ישירות ב-<span class="ltr">AVIA NET</span>.<span class="more"> ליפן, סין, ארה״ב וקנדה שולחים בקשה אחת ומקבלים הצעה מהצוות.</span></p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="#request">בקשת הצעה לרכבת</a>
+            <a class="btn btn-ghost btn-lg" href="#europe">איך מזמינים אירופה לבד</a>
+          </div>
+          <p class="assure">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--whatsapp)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            אותו חשבון סוכן, אותו טלפון, גם לטיסה וגם לרכבת
+          </p>
+        </div>
+
+        <!-- The picture: a departures board. The last column is who books it. -->
+        <figure class="board" aria-labelledby="board-cap">
+          <div class="board-head">
+            <span class="mono">RAIL · WHO BOOKS IT</span>
+            <span class="clock" aria-label="שעות הצוות">09:00–17:00</span>
+          </div>
+          <table>
+            <caption class="visually-hidden">איך מזמינים רכבת בכל אזור</caption>
+            <thead><tr><th scope="col">אזור</th><th scope="col">קוד</th><th scope="col">מזמינים</th></tr></thead>
+            <tbody>
+              <tr>
+                <td class="rg">אירופה<small>Rail Europe</small></td>
+                <td class="code">EU</td>
+                <td><span class="how self">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 22h8"/></svg>
+                  לבד ב-<span class="ltr">AVIA NET</span></span></td>
+              </tr>
+              <tr>
+                <td class="rg">יפן<small>Japan Railway</small></td>
+                <td class="code">JP</td>
+                <td><span class="how office">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 5c0 8.3 6.7 15 15 15l2-3.2-4.3-2.4-2.3 2.3a15 15 0 0 1-5.1-5.1l2.3-2.3L9.2 5H4z"/></svg>
+                  דרך המשרד</span></td>
+              </tr>
+              <tr>
+                <td class="rg">סין</td>
+                <td class="code">CN</td>
+                <td><span class="how office">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 5c0 8.3 6.7 15 15 15l2-3.2-4.3-2.4-2.3 2.3a15 15 0 0 1-5.1-5.1l2.3-2.3L9.2 5H4z"/></svg>
+                  דרך המשרד</span></td>
+              </tr>
+              <tr>
+                <td class="rg">ארה״ב</td>
+                <td class="code">US</td>
+                <td><span class="how office">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 5c0 8.3 6.7 15 15 15l2-3.2-4.3-2.4-2.3 2.3a15 15 0 0 1-5.1-5.1l2.3-2.3L9.2 5H4z"/></svg>
+                  דרך המשרד</span></td>
+              </tr>
+              <tr>
+                <td class="rg">קנדה</td>
+                <td class="code">CA</td>
+                <td><span class="how office">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 5c0 8.3 6.7 15 15 15l2-3.2-4.3-2.4-2.3 2.3a15 15 0 0 1-5.1-5.1l2.3-2.3L9.2 5H4z"/></svg>
+                  דרך המשרד</span></td>
+              </tr>
+            </tbody>
+          </table>
+          <figcaption class="board-foot" id="board-cap">מסלולים, מחירים וזמינות: בתוך המערכת לאירופה, ובהצעה בכתב לשאר.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROOF BAR ============ -->
+  <section class="proof" aria-label="רכבות במספרים">
+    <div class="wrap">
+      <dl>
+        <div class="stat"><dt>אזורים שאנחנו מכסים</dt><dd>5</dd></div>
+        <div class="stat"><dt>אירופה, הזמנה עצמית</dt><dd class="ltr name">Rail Europe</dd></div>
+        <div class="stat"><dt>יפן, דרך הצוות</dt><dd class="ltr name">Japan Railway</dd></div>
+        <div class="stat"><dt>זמן מענה להצעה</dt><dd><span class="tbd">[שעות]</span></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ============ TWO PATHS ============ -->
+  <section class="section" aria-labelledby="paths-title">
+    <div class="wrap">
+      <div class="intro">
+        <div class="eyebrow">TWO WAYS TO BOOK</div>
+        <h2 class="h2" id="paths-title">שני מסלולים, לפי היעד</h2>
+        <p class="lead">היעד קובע את הדרך. לא צריך לנחש: אם זו אירופה, המערכת. כל השאר, אנחנו.</p>
+      </div>
+      <div class="paths">
+        <article class="path" aria-labelledby="p-self">
+          <div class="tagline">EUROPE · SELF-SERVICE</div>
+          <h3 id="p-self">אירופה, ב-<span class="ltr">AVIA NET</span></h3>
+          <p>כרטיסי נקודה לנקודה ברשת Rail Europe, ישר מהחשבון שלכם. מזמינים ומנפיקים בלי לחכות לנו.</p>
+          <ul>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <div>אותו חשבון סוכן של הטיסות<small>אין חשבון? <a href="/avia-net#signup">פתיחה תוך יום עסקים</a></small></div>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <div>רישום חד־פעמי למערכת הרכבות<small><a href="#europe">שדה אחד שכדאי למלא נכון</a></small></div>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <div>עמלה לסוכן<small><span class="tbd">[להשלים: אחוז או מרווח, ואם זהה לטיסות]</span></small></div>
+            </li>
+          </ul>
+          <div class="act">
+            <a class="btn btn-navy" href="#" data-todo="כתובת מסך הכניסה של AVIA NET">כניסה ל-AVIA NET</a>
+            <a class="btn btn-line" href="#europe">מדריך רישום</a>
+          </div>
+        </article>
+
+        <article class="path office" aria-labelledby="p-office">
+          <div class="tagline">JAPAN · CHINA · USA · CANADA</div>
+          <h3 id="p-office">שאר העולם, דרך המשרד</h3>
+          <p>הרכבות האלה לא נמכרות במערכת. שולחים בקשה, והצוות חוזר עם הצעה בכתב ומנפיק.</p>
+          <ul>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--gold-700)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              <div>יפן, כולל כרטיסי רכבת ארציים<small><span class="tbd">[להשלים: JR Pass, כרטיסים אזוריים, ואיך הלקוח מקבל את השובר]</span></small></div>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--gold-700)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              <div>סין, ארה״ב וקנדה<small>נקודה לנקודה, לפי מסלול ותאריך</small></div>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--gold-700)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              <div>שינויים וביטולים בכרטיס שהונפק<small>בכל אזור, גם באירופה, דרך הצוות</small></div>
+            </li>
+          </ul>
+          <div class="act">
+            <a class="btn btn-navy" href="#request">בקשת הצעה</a>
+            <a class="btn btn-line" href="tel:+97235269654"><span class="ltr">03-5269654</span></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EUROPE SETUP ============ -->
+  <section class="section" id="europe" aria-labelledby="europe-title">
+    <div class="wrap">
+      <div class="band setup">
+        <div>
+          <div class="eyebrow">RAIL EUROPE · FIRST-TIME SETUP</div>
+          <h2 class="h2" id="europe-title">רישום ל-<span class="nb ltr">Rail Europe</span> בשלוש דקות</h2>
+          <p class="lead">פעם אחת, בהזמנה הראשונה. שדה אחד קובע אם נוכל לאתר את ההזמנה כשתתקשרו.</p>
+          <ol class="steps">
+            <li>
+              <span class="n">01</span>
+              <div>
+                <h3>נכנסים ל-<span class="ltr">AVIA NET</span> ופותחים את מסך הרכבות</h3>
+                <p>עם שם המשתמש הרגיל של הטיסות. <span class="tbd">[להשלים: שם הלשונית או הקישור במערכת]</span></p>
+              </div>
+            </li>
+            <li>
+              <span class="n">02</span>
+              <div>
+                <h3>בשדה <span class="ltr">Agency name</span> — שם המשרד ושם הסוכן</h3>
+                <p>שניהם, באנגלית. כך כל סוכן במשרד מזוהה בנפרד, ואנחנו מוצאים את ההזמנה לפי השם.</p>
+              </div>
+            </li>
+            <li>
+              <span class="n">03</span>
+              <div>
+                <h3>בשדה <span class="ltr">Designation</span> — מספר כלשהו</h3>
+                <p>השדה חובה אבל לא נבדק. 1 מספיק.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <figure class="mock" aria-labelledby="mock-cap">
+          <div class="mock-bar">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--ink-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            <span class="mono">RAIL EUROPE · AGENT PROFILE</span>
+          </div>
+          <div class="mock-body" aria-hidden="true">
+            <div class="mf key">
+              <span class="lbl">Agency name</span>
+              <span class="val">Galil Travel – Dana Cohen</span>
+              <span class="note">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                שם המשרד ושם הסוכן. לא רק שם המשרד.
+              </span>
+            </div>
+            <div class="mf">
+              <span class="lbl">Designation</span>
+              <span class="val">1</span>
+              <span class="note">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
+                כל מספר. השדה לא נבדק.
+              </span>
+            </div>
+            <div class="mf">
+              <span class="lbl">Email</span>
+              <span class="val">dana@galil-travel.co.il</span>
+            </div>
+          </div>
+          <figcaption class="mock-foot" id="mock-cap">דוגמה למילוי. בטופס האמיתי: שם המשרד ושם הסוכן שלכם, באנגלית. השדות במערכת עשויים להופיע בסדר אחר.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REQUEST FORM ============ -->
+  <section class="signup dark" id="request" aria-labelledby="request-title">
+    <div class="wrap signup-grid">
+      <div>
+        <div class="eyebrow">RAIL QUOTE REQUEST</div>
+        <h2 class="h2" id="request-title">בקשת הצעה לרכבת</h2>
+        <p class="lead">יפן, סין, ארה״ב, קנדה, או מסלול מורכב באירופה. חמישה שדות חובה, ואנחנו חוזרים עם:</p>
+        <ul class="what">
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-500)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>מסלול ומחיר לנוסע, בכתב</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-500)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>תנאי שינוי וביטול של הכרטיס</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-500)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>מה הלקוח מקבל ביד, ומתי</li>
+        </ul>
+        <ul class="contact-list">
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--gold-500)" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 5c0 8.3 6.7 15 15 15l2-3.2-4.3-2.4-2.3 2.3a15 15 0 0 1-5.1-5.1l2.3-2.3L9.2 5H4z"/></svg>
+            <span>דחוף? <a href="tel:+97235269654" class="ltr">03-5269654</a></span>
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--gold-500)" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="m3 7 9 6 9-6"/></svg>
+            <span>או במייל: <a href="mailto:res1@ets-avia.com" class="ltr">res1@ets-avia.com</a></span>
+          </li>
+        </ul>
+      </div>
+
+      <form class="form" id="rail-form" action="#" method="post" novalidate>
+        <div class="fields">
+          <fieldset id="fs-region" aria-describedby="e-region">
+            <legend>לאן? <span class="req" aria-hidden="true">*</span></legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="region" value="jp" required><span>יפן</span></label>
+              <label class="chip"><input type="radio" name="region" value="cn"><span>סין</span></label>
+              <label class="chip"><input type="radio" name="region" value="us"><span>ארה״ב</span></label>
+              <label class="chip"><input type="radio" name="region" value="ca"><span>קנדה</span></label>
+              <label class="chip"><input type="radio" name="region" value="eu"><span>אירופה</span></label>
+            </div>
+            <p class="chips-err" id="e-region" hidden>נא לבחור אזור</p>
+          </fieldset>
+
+          <p class="reroute" id="reroute" role="status" hidden>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
+            <span>נקודה לנקודה באירופה מהיר יותר לבד ב-<span class="nb ltr">AVIA NET</span>. <a href="#europe">איך נרשמים</a>. מסלול מורכב או כרטיס שכבר הונפק? המשיכו כאן.</span>
+          </p>
+
+          <div class="row">
+            <div class="field">
+              <label for="f-route">מסלול <span class="opt">(מאיפה לאן, או "כרטיס ארצי")</span></label>
+              <input id="f-route" name="route" type="text" placeholder="למשל: טוקיו – קיוטו – אוסקה">
+            </div>
+            <div class="field">
+              <label for="f-date">תאריך נסיעה ראשון <span class="opt">(אם ידוע)</span></label>
+              <input id="f-date" name="date" type="date" dir="ltr">
+            </div>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="f-pax">נוסעים</label>
+              <select id="f-pax" name="pax">
+                <option>1</option><option selected>2</option><option>3</option><option>4</option><option>5–9</option><option value="10+">10 ומעלה</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-agency">שם הסוכנות <span class="req" aria-hidden="true">*</span></label>
+              <input id="f-agency" name="agency" type="text" autocomplete="organization" required aria-describedby="e-agency">
+              <span class="err" id="e-agency" hidden>נא למלא את שם הסוכנות</span>
+            </div>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="f-name">איש קשר <span class="req" aria-hidden="true">*</span></label>
+              <input id="f-name" name="name" type="text" autocomplete="name" placeholder="שם מלא" required aria-describedby="e-name">
+              <span class="err" id="e-name" hidden>נא למלא שם איש קשר</span>
+            </div>
+            <div class="field">
+              <label for="f-phone">טלפון <span class="req" aria-hidden="true">*</span></label>
+              <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" required aria-describedby="e-phone">
+              <span class="err" id="e-phone" hidden>נא למלא מספר טלפון תקין</span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-email">אימייל <span class="req" aria-hidden="true">*</span></label>
+            <input id="f-email" name="email" type="email" inputmode="email" autocomplete="email" dir="ltr" required aria-describedby="h-email e-email">
+            <span class="hint" id="h-email">לכאן תישלח ההצעה</span>
+            <span class="err" id="e-email" hidden>נא למלא כתובת אימייל תקינה</span>
+          </div>
+          <div class="field">
+            <label for="f-notes">משהו שחשוב לדעת <span class="opt">(מחלקה, גמישות בתאריכים, מטען)</span></label>
+            <textarea id="f-notes" name="notes" rows="3"></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn btn-primary btn-lg" type="submit">שליחת בקשה</button>
+            <span class="note">ללא עלות וללא התחייבות</span>
+          </div>
+          <p class="legal">השליחה מהווה הסכמה ל<a href="/privacy">מדיניות הפרטיות</a>. הפרטים משמשים רק להכנת ההצעה.</p>
+        </div>
+
+        <div class="form-done" role="status" tabindex="-1">
+          <h3>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            הבקשה התקבלה
+          </h3>
+          <p>מה קורה עכשיו:</p>
+          <ol>
+            <li>הצוות בודק מסלול וזמינות מול המפעיל.</li>
+            <li>הצעה בכתב מגיעה למייל, <span class="tbd">[תוך X שעות עבודה]</span>.</li>
+            <li>מאשרים, ואנחנו מנפיקים ושולחים את הכרטיס.</li>
+          </ol>
+          <p>דחוף? <a href="tel:+97235269654" class="ltr">03-5269654</a></p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap faq-grid">
+      <div>
+        <div class="eyebrow">RAIL · FAQ</div>
+        <h2 class="h2" id="faq-title">מה סוכנים שואלים על רכבות</h2>
+        <p class="lead">לא מצאתם? <a href="tel:+97235269654" class="ltr">03-5269654</a></p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>למה יפן לא במערכת, כמו אירופה?</summary>
+          <p class="answer">הרכבות ביפן, בסין, בארה״ב ובקנדה מונפקות ידנית מול המפעיל, ולכן עוברות דרך הצוות. אתם שולחים בקשה, מקבלים הצעה בכתב, ואנחנו מנפיקים.</p>
+        </details>
+        <details>
+          <summary>מה בדיוק כותבים בשדה <span class="ltr">Agency name</span>?</summary>
+          <p class="answer">שם המשרד ושם הסוכן, באנגלית. למשל <span class="ltr">Galil Travel – Dana Cohen</span>. כשכמה סוכנים באותו משרד מזמינים, זה מה שמאפשר לנו למצוא הזמנה של סוכן מסוים.</p>
+        </details>
+        <details>
+          <summary>ומה כותבים בשדה <span class="ltr">Designation</span>?</summary>
+          <p class="answer">מספר כלשהו. השדה חובה בטופס אבל לא רלוונטי לנו ולא נבדק.</p>
+        </details>
+        <details>
+          <summary>הלקוח רוצה לשנות כרטיס רכבת שכבר הונפק</summary>
+          <p class="answer">שינויים וביטולים, בכל אזור, עוברים דרך הצוות. התקשרו או <a href="#request">שלחו בקשה</a> עם פרטי ההזמנה. <span class="tbd">[להשלים: האם יש דמי טיפול על שינוי]</span></p>
+        </details>
+        <details>
+          <summary>כמה עמלה יש על רכבות?</summary>
+          <p class="answer"><span class="tbd">[להשלים: אחוז או מרווח, ואם זה שונה בין אירופה לשאר העולם.]</span></p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ OTHER SERVICES ============ -->
+  <section class="section services-wrap" aria-labelledby="more-title">
+    <div class="wrap">
+      <div class="eyebrow">MORE FROM ETS AVIA</div>
+      <h2 class="h2" id="more-title">עוד דברים שאפשר להזמין אצלנו</h2>
+      <div class="services">
+        <a class="service" href="/groups">
+          <h3>קבוצות בלואו־קוסט</h3>
+          <p>מ-10 נוסעים, הצעה בכתב מחברת התעופה.</p>
+          <span class="go">לעמוד הקבוצות ←</span>
+        </a>
+        <a class="service" href="/lounges">
+          <h3>טרקליני VIP</h3>
+          <p>ב-AVIA NET, עד 24 שעות לפני הטיסה.</p>
+          <span class="go">לטרקלינים ←</span>
+        </a>
+        <a class="service" href="/private-flights">
+          <h3>טיסות פרטיות</h3>
+          <p>מטוס פרטי וצ׳רטר, דרך הצוות.</p>
+          <span class="go">לטיסות פרטיות ←</span>
+        </a>
+        <a class="service" href="/tours">
+          <h3>טיולים מאורגנים</h3>
+          <p>Globus, Cosmos ו-Avalon.</p>
+          <span class="go">לטיולים ←</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer" style="margin-top: 72px;">
+  <div class="wrap sitemap">
+    <div class="brandcol">
+      <a class="logo" href="/" aria-label="ETS AVIA — עמוד הבית">ETS <b>AVIA</b></a>
+      <p>מרכז הזמנות טיסות לסוכני נסיעות בלבד. נציגים רשמיים בישראל של תשע חברות תעופה, ו-AVIA NET לכל השאר.</p>
+      <address>
+        <span>בנק ישראל 20, תל אביב</span>
+        <a href="tel:+97235269654" class="ltr" style="align-self: flex-start;">03-5269654</a>
+        <a href="mailto:res1@ets-avia.com" class="ltr" style="align-self: flex-start;">res1@ets-avia.com</a>
+      </address>
+    </div>
+    <details class="col" data-desktop-open>
+      <summary>מערכת והזמנות</summary>
+      <ul>
+        <li><a class="strong" href="/avia-net#signup">פתיחת חשבון סוכן</a></li>
+        <li><a href="#" data-todo="כתובת מסך הכניסה של AVIA NET">כניסה ל-AVIA NET</a></li>
+        <li><a href="/groups">קבוצות בלואו־קוסט</a></li>
+        <li><a href="/faq">שאלות נפוצות</a></li>
+      </ul>
+    </details>
+    <details class="col" data-desktop-open>
+      <summary>נציגויות רשמיות</summary>
+      <ul class="en">
+        <li><a href="/vietjet-vietnam">Vietjet</a></li>
+        <li><a href="/thai-vietjet">Thai Vietjet</a></li>
+        <li><a href="/cebupacific">Cebu Pacific</a></li>
+        <li><a href="/china-eastern">China Eastern</a></li>
+        <li><a href="/shanghai-airlines">Shanghai Airlines</a></li>
+        <li><a href="/spicejet">SpiceJet</a></li>
+        <li><a href="/airniugini">Air Niugini</a></li>
+        <li><a href="/buddah-air">Buddha Air</a></li>
+        <li><a href="/cemair">CemAir</a></li>
+      </ul>
+    </details>
+    <details class="col" open data-desktop-open>
+      <summary>שירותים</summary>
+      <ul>
+        <li><a href="/rail" aria-current="page">רכבות בעולם</a></li>
+        <li><a href="/private-flights">טיסות פרטיות</a></li>
+        <li><a href="/lounges">טרקליני VIP</a></li>
+        <li><a href="/tours">טיולים מאורגנים</a></li>
+      </ul>
+    </details>
+    <details class="col" data-desktop-open>
+      <summary>החברה</summary>
+      <ul>
+        <li><a href="/about">אודות</a></li>
+        <li><a href="/about#desks">למי פונים — דסקים ושלוחות</a></li>
+        <li><a href="/newsletter">ניוזלטר לסוכנים</a></li>
+      </ul>
+    </details>
+  </div>
+  <div class="legalbar">
+    <div class="wrap">
+      <span>© 2026 אי.טי.אס אויה 3000 בע״מ · מקבוצת אופיר</span>
+      <span>האתר מיועד לסוכני נסיעות מורשים. נוסעים פרטיים — דרך סוכן הנסיעות שלכם.</span>
+      <nav aria-label="משפטי">
+        <ul>
+          <li><a href="/accessibility">הצהרת נגישות</a></li>
+          <li><a href="/privacy">מדיניות פרטיות</a></li>
+          <li><a href="/terms">תנאי שימוש</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<div class="dock" aria-label="יצירת קשר מהירה">
+  <a class="btn call" href="tel:+97235269654">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--gold-500)" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 5c0 8.3 6.7 15 15 15l2-3.2-4.3-2.4-2.3 2.3a15 15 0 0 1-5.1-5.1l2.3-2.3L9.2 5H4z"/></svg>
+    התקשרו
+  </a>
+  <a class="btn wa" href="#" data-todo="קישור wa.me למספר הוואטסאפ לסוכנים">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>
+    וואטסאפ
+  </a>
+</div>
+
+<script>
+{
+  // Mobile menu (same as the other pages)
+  const btn = document.getElementById('menu-btn');
+  const menu = document.getElementById('menu');
+  const path = btn.querySelector('path');
+  const setMenu = (open) => {
+    btn.setAttribute('aria-expanded', String(open));
+    btn.setAttribute('aria-label', open ? 'סגירת התפריט' : 'תפריט');
+    menu.hidden = !open;
+    path.setAttribute('d', open ? 'M6 6l12 12M18 6L6 18' : 'M3 6h18M3 12h18M3 18h18');
+  };
+  btn.addEventListener('click', () => setMenu(menu.hidden));
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !menu.hidden) { setMenu(false); btn.focus(); } });
+  menu.addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
+
+  // Footer columns: open on desktop
+  const mq = window.matchMedia('(min-width: 1024px)');
+  const cols = document.querySelectorAll('[data-desktop-open]');
+  const sync = () => { if (mq.matches) cols.forEach((c) => { c.open = true; }); };
+  sync();
+  mq.addEventListener ? mq.addEventListener('change', sync) : mq.addListener(sync);
+
+  // Rail request form
+  const form = document.getElementById('rail-form');
+  const el = (n) => form.elements[n];
+  const fsRegion = document.getElementById('fs-region');
+  const reroute = document.getElementById('reroute');
+
+  // Europe point-to-point is faster self-service: say so, but don't block the request.
+  form.querySelectorAll('input[name="region"]').forEach((r) => r.addEventListener('change', () => {
+    reroute.hidden = el('region').value !== 'eu';
+    fsRegion.removeAttribute('aria-invalid');
+    document.getElementById('e-region').hidden = true;
+  }));
+
+  const checks = {
+    agency: (v) => v.trim().length > 1,
+    name: (v) => v.trim().length > 1,
+    phone: (v) => v.replace(/\D/g, '').length >= 9,
+    email: (v) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim())
+  };
+  function validate(n) {
+    const input = el(n);
+    const ok = checks[n](input.value);
+    input.setAttribute('aria-invalid', ok ? 'false' : 'true');
+    document.getElementById('e-' + n).hidden = ok;
+    return ok;
+  }
+  Object.keys(checks).forEach((n) => {
+    const input = el(n);
+    input.addEventListener('blur', () => { if (input.value) validate(n); });
+    input.addEventListener('input', () => { if (input.getAttribute('aria-invalid') === 'true') validate(n); });
+  });
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    let first = null;
+    if (!el('region').value) {
+      fsRegion.setAttribute('aria-invalid', 'true');
+      document.getElementById('e-region').hidden = false;
+      first = form.querySelector('input[name="region"]');
+    }
+    Object.keys(checks).forEach((n) => { if (!validate(n) && !first) first = el(n); });
+    if (first) { first.focus(); return; }
+    form.classList.add('is-done');
+    form.querySelector('.form-done').focus();
+  });
+}
+</script>
+</body>
+</html>

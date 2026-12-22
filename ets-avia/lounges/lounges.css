@@ -1,0 +1,118 @@
+/*
+ * ETS AVIA: VIP lounges page (/lounges).
+ * Builds on tokens.css + site.css. No hard-coded hex: every color is a token.
+ * One idea runs the page: you book it yourself in AVIA NET, and the window closes 24 hours before take-off.
+ */
+
+/* ---------- Shared with carrier / groups / avia-net / rail ---------- */
+.crumbs { padding-top: 18px; font-size: var(--text-caption); color: var(--on-dark-3); }
+.crumbs ol { display: flex; flex-wrap: wrap; gap: 4px 8px; list-style: none; margin: 0; padding: 0; }
+.crumbs li + li::before { content: "/"; margin-inline-end: 8px; color: var(--line-dark-strong); }
+.crumbs a { color: var(--on-dark-2); display: inline-flex; min-height: var(--tap-min); align-items: center; }
+.crumbs a:hover { color: var(--gold-500); }
+.crumbs [aria-current] { display: inline-flex; min-height: var(--tap-min); align-items: center; color: var(--on-dark); }
+.pill {
+  display: inline-flex; align-items: center; gap: 8px; margin-bottom: 16px;
+  border: 1px solid var(--line-dark-strong); border-radius: var(--radius-pill);
+  padding: 6px 14px 6px 12px; font-size: var(--text-label); color: var(--on-dark);
+}
+section[id] { scroll-margin-top: 24px; }
+.btn-navy { background: var(--navy-900); color: var(--on-dark); }
+.btn-navy:hover { background: var(--navy-800); color: var(--on-dark); }
+.btn-line { border-color: var(--navy-900); color: var(--navy-900); font-weight: 600; }
+.btn-line:hover { background: var(--navy-900); color: var(--on-dark); }
+.services-wrap { padding-bottom: 8px; }
+.proof dd.name { font-size: 21px; line-height: 1.2; }
+@media (min-width: 1024px) { .proof dd.name { font-size: 30px; } }
+
+/* ---------- Hero ---------- */
+.l-hero .wrap { padding-top: 0; padding-bottom: 44px; }
+@media (min-width: 1024px) { .l-hero .wrap { padding-bottom: 76px; } }
+.l-hero .hero-grid { margin-top: 18px; }
+@media (min-width: 1024px) {
+  .l-hero .hero-grid { margin-top: 36px; align-items: center; }
+  .l-hero .pass { grid-column: span 5; }
+}
+.assure-link { color: var(--gold-500); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+.assure-link:hover { color: var(--on-dark); }
+
+/* Hero picture: the voucher, torn at the 24-hour line. Shown on phones too. */
+.pass {
+  margin: 0; min-width: 0; background: var(--navy-950); border: 1px solid var(--line-dark-strong);
+  border-radius: var(--radius-card); box-shadow: 0 28px 60px rgba(0, 0, 0, 0.35); position: relative;
+}
+.pass-head {
+  display: flex; align-items: center; gap: 10px; padding: 12px 18px;
+  border-bottom: 1px solid var(--line-dark-strong); color: var(--on-dark-3); font-size: var(--text-mono);
+}
+.pass-head { direction: ltr; }
+.pass-head .mono { letter-spacing: var(--tracking-mono); white-space: nowrap; }
+.pass-head .via { margin-left: auto; white-space: nowrap; color: var(--gold-500); font-family: var(--font-mono); }
+.pass-body { padding: 20px 18px 18px; direction: ltr; text-align: left; }
+@media (min-width: 768px) { .pass-body { padding: 26px 26px 22px; } }
+.pass-route { display: flex; align-items: center; gap: 16px; margin-bottom: 20px; }
+.pass-route .k { display: block; font-family: var(--font-mono); font-size: var(--text-mono); letter-spacing: var(--tracking-mono); color: var(--on-dark-3); }
+.pass-route .code { font-family: var(--font-display); font-size: 38px; line-height: 1.05; color: var(--on-dark); }
+@media (min-width: 1024px) { .pass-route .code { font-size: 46px; } }
+.pass-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 18px; }
+.pass-grid dt { font-family: var(--font-mono); font-size: var(--text-mono); letter-spacing: 0.1em; color: var(--on-dark-3); text-transform: uppercase; }
+.pass-grid dd { color: var(--on-dark); font-size: var(--text-body-s); margin-top: 3px; }
+.pass-grid dd.mono { font-size: var(--text-label); }
+.pass-grid dd.gold { color: var(--gold-500); }
+.pass-grid .tbd { direction: rtl; display: inline-block; }
+
+/* Perforation: the 24-hour cut */
+.pass-line { position: relative; height: 0; display: flex; align-items: center; }
+.pass-line .cut { flex: 1; border-top: 2px dashed var(--gold-500); margin-inline: 14px; opacity: .8; }
+.pass-line .dot {
+  width: 22px; height: 22px; border-radius: var(--radius-round); background: var(--navy-900);
+  border: 1px solid var(--line-dark-strong); flex: none; margin-inline: -11px;
+}
+.pass-foot {
+  display: flex; gap: 12px; align-items: flex-start; padding: 16px 18px 16px;
+  font-size: var(--text-caption); line-height: 1.5; color: var(--on-dark-2);
+}
+@media (min-width: 768px) { .pass-foot { padding: 18px 26px; } }
+.pass-foot .t24 {
+  flex: none; direction: ltr; background: var(--gold-500); color: var(--navy-950); font-weight: 500;
+  font-size: var(--text-mono); padding: 3px 9px; border-radius: var(--radius-pill);
+}
+
+/* ---------- 24h checker ---------- */
+.check-grid { display: grid; gap: 28px; }
+@media (min-width: 1024px) { .check-grid { grid-template-columns: 5fr 7fr; gap: 56px; align-items: start; } }
+.checker { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-card); padding: 22px 20px; display: grid; gap: 20px; }
+@media (min-width: 768px) { .checker { padding: 32px 30px; } }
+.checker .row { display: grid; gap: 18px; }
+@media (min-width: 768px) { .checker .row { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.checker input { width: 100%; padding: 0 14px; }
+
+.verdict { border-top: 1px solid var(--line); padding-top: 20px; min-height: 132px; }
+.verdict > div { display: none; }
+.verdict[data-state="idle"] .v-idle,
+.verdict[data-state="open"] .v-open,
+.verdict[data-state="tight"] .v-tight,
+.verdict[data-state="closed"] .v-closed,
+.verdict[data-state="past"] .v-past { display: grid; gap: 14px; justify-items: start; }
+.v-idle { grid-auto-flow: column; align-items: center; color: var(--ink-2); font-size: var(--text-body-s); }
+.verdict[data-state="idle"] .v-idle { display: flex; gap: 10px; }
+.v-top { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; width: 100%; }
+.v-top .left { margin-inline-start: auto; font-family: var(--font-body); font-size: var(--text-label); color: var(--ink-2); }
+.verdict p { color: var(--ink); font-size: var(--text-body); line-height: 1.6; }
+.verdict strong { color: var(--navy-900); }
+.badge { font-size: var(--text-caption); font-weight: 700; padding: 4px 12px; border-radius: var(--radius-pill); }
+.badge.ok { background: var(--success-bg); color: var(--success); }
+.badge.warn { background: color-mix(in srgb, var(--gold-500) 24%, var(--surface)); color: var(--gold-800); }
+.badge.no { background: color-mix(in srgb, var(--error) 12%, var(--surface)); color: var(--error); }
+.bar { width: 100%; height: 6px; background: var(--surface-tint); border-radius: var(--radius-pill); overflow: hidden; }
+.bar span { display: block; height: 100%; background: var(--success); border-radius: inherit; transition: width 300ms ease; }
+.bar.tight span { background: var(--gold-700); }
+
+/* ---------- Who to offer it to ---------- */
+.fits { display: grid; gap: var(--space-4); }
+@media (min-width: 768px) { .fits { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; } }
+@media (min-width: 1024px) { .fits { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.fit { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-card); padding: 22px 20px; }
+@media (min-width: 1024px) { .fit { padding: 28px 24px; } }
+.fit h3 { font-family: var(--font-body); font-size: 19px; font-weight: 700; color: var(--navy-900); margin: 14px 0 6px; }
+.fit p { color: var(--ink-2); font-size: var(--text-body-s); line-height: 1.6; }

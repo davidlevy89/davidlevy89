@@ -1,0 +1,193 @@
+/*
+ * ETS AVIA: private flights page (/private-flights), "טיסות פרטיות וצ׳רטר".
+ * Builds on tokens.css + site.css. No hard-coded hex: every color is a token.
+ * One idea runs the page: tell us how many people and where, and the desk comes back with the right aircraft and a price.
+ */
+
+/* ---------- Shared with carrier / groups / avia-net / rail / lounges ---------- */
+.crumbs { padding-top: 18px; font-size: var(--text-caption); color: var(--on-dark-3); }
+.crumbs ol { display: flex; flex-wrap: wrap; gap: 4px 8px; list-style: none; margin: 0; padding: 0; }
+.crumbs li + li::before { content: "/"; margin-inline-end: 8px; color: var(--line-dark-strong); }
+.crumbs a { color: var(--on-dark-2); display: inline-flex; min-height: var(--tap-min); align-items: center; }
+.crumbs a:hover { color: var(--gold-500); }
+.crumbs [aria-current] { display: inline-flex; min-height: var(--tap-min); align-items: center; color: var(--on-dark); }
+.pill {
+  display: inline-flex; align-items: center; gap: 8px; margin-bottom: 16px;
+  border: 1px solid var(--line-dark-strong); border-radius: var(--radius-pill);
+  padding: 6px 14px 6px 12px; font-size: var(--text-label); color: var(--on-dark);
+}
+.pill svg { flex: none; }
+section[id] { scroll-margin-top: 24px; }
+.btn-navy { background: var(--navy-900); color: var(--on-dark); }
+.btn-navy:hover { background: var(--navy-800); color: var(--on-dark); }
+.services-wrap { padding-bottom: 8px; }
+.proof dd.name { font-size: 21px; line-height: 1.2; }
+@media (min-width: 1024px) { .proof dd.name { font-size: 30px; } }
+.assure-link { color: var(--gold-500); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+.assure-link:hover { color: var(--on-dark); }
+
+/* ---------- Hero ---------- */
+.p-hero .wrap { padding-top: 0; padding-bottom: 44px; }
+@media (min-width: 1024px) { .p-hero .wrap { padding-bottom: 76px; } }
+.p-hero .hero-grid { margin-top: 18px; }
+@media (min-width: 1024px) {
+  .p-hero .hero-grid { margin-top: 36px; align-items: center; }
+  .p-hero .brief { grid-column: span 5; }
+}
+
+/* Hero picture: the flight brief the desk sends back. The schedule line is the agent's, not the airline's. */
+.brief {
+  margin: 0; min-width: 0; background: var(--navy-950); border: 1px solid var(--line-dark-strong);
+  border-radius: var(--radius-card); box-shadow: 0 28px 60px rgba(0, 0, 0, 0.35); direction: ltr; text-align: left;
+}
+.brief-head {
+  display: flex; align-items: center; gap: 10px; padding: 12px 18px;
+  border-bottom: 1px solid var(--line-dark-strong); color: var(--on-dark-3);
+  font-family: var(--font-mono); font-size: var(--text-mono); letter-spacing: var(--tracking-mono);
+}
+.brief-head .st {
+  margin-left: auto; color: var(--navy-950); background: var(--gold-500); letter-spacing: 0.06em;
+  padding: 2px 9px; border-radius: var(--radius-pill); font-weight: 500; white-space: nowrap;
+}
+.brief-body { padding: 20px 18px 6px; }
+@media (min-width: 768px) { .brief-body { padding: 26px 26px 8px; } }
+.brief-route { display: flex; align-items: center; gap: 16px; }
+.brief-route .k { display: block; font-family: var(--font-mono); font-size: var(--text-mono); letter-spacing: var(--tracking-mono); color: var(--on-dark-3); }
+.brief-route .code { font-family: var(--font-display); font-size: 38px; line-height: 1.05; color: var(--on-dark); }
+@media (min-width: 1024px) { .brief-route .code { font-size: 46px; } }
+.brief-route svg { flex: none; }
+.brief-jet { display: block; margin: 18px 0 4px; width: 100%; height: auto; }
+.brief-rows { border-top: 1px solid var(--line-dark-strong); }
+.brief-rows div {
+  display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 12px; align-items: baseline;
+  padding: 11px 18px; border-bottom: 1px solid var(--line-dark-strong);
+}
+@media (min-width: 768px) { .brief-rows div { padding-inline: 26px; grid-template-columns: 116px minmax(0, 1fr); } }
+.brief-rows dt { font-family: var(--font-mono); font-size: var(--text-mono); letter-spacing: 0.1em; color: var(--on-dark-3); text-transform: uppercase; }
+.brief-rows dd { color: var(--on-dark); font-size: var(--text-body-s); }
+.brief-rows dd.gold { color: var(--gold-500); font-family: var(--font-mono); font-size: var(--text-label); }
+.brief-rows .tbd { direction: rtl; display: inline-block; }
+.brief-foot { direction: rtl; text-align: right; padding: 14px 18px 16px; font-size: var(--text-caption); line-height: 1.5; color: var(--on-dark-2); }
+@media (min-width: 768px) { .brief-foot { padding: 16px 26px 18px; } }
+
+/* ---------- Aircraft sizer ---------- */
+.sizer-grid { display: grid; gap: 28px; }
+@media (min-width: 1024px) { .sizer-grid { grid-template-columns: 4fr 8fr; gap: 56px; align-items: start; } }
+.sizer { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-card); overflow: hidden; }
+.sizer-controls { display: grid; gap: 20px; padding: 22px 20px; border-bottom: 1px solid var(--line); }
+@media (min-width: 768px) { .sizer-controls { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 28px; padding: 28px 30px; align-items: start; } }
+.sizer fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+.sizer legend, .sizer .lbl { font-size: var(--text-label); font-weight: 600; color: var(--ink); padding: 0; margin-bottom: 9px; display: block; }
+
+/* Passenger stepper (same as /groups) */
+.stepper { display: grid; grid-template-columns: var(--control-h-desktop) minmax(0, 1fr) var(--control-h-desktop); }
+@media (max-width: 767px) { .stepper { grid-template-columns: var(--control-h-mobile) minmax(0, 1fr) var(--control-h-mobile); } }
+.stepper input { text-align: center; border-radius: 0; font-family: var(--font-mono); -moz-appearance: textfield; width: 100%; }
+.stepper input::-webkit-outer-spin-button, .stepper input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+.stepper button {
+  border: 1px solid var(--line-field); background: var(--surface); color: var(--navy-900);
+  font: 500 20px/1 var(--font-mono); cursor: pointer; transition: background-color 150ms ease;
+}
+.stepper button:hover { background: var(--surface-tint); }
+.stepper button:first-child { border-radius: 0 var(--radius-control) var(--radius-control) 0; border-inline-end: 0; }
+.stepper button:last-child { border-radius: var(--radius-control) 0 0 var(--radius-control); border-inline-start: 0; }
+.sizer .hint { display: block; margin-top: 7px; font-size: var(--text-caption); color: var(--ink-2); }
+
+/* Distance chips: reuse .chip from site.css, which lives under .form there. Re-scoped here. */
+.sizer .chips { display: flex; flex-wrap: wrap; gap: 9px; }
+
+/* The four classes, drawn to relative scale. The one that fits is lit; the rest step back. */
+.classes { list-style: none; margin: 0; padding: 0; }
+.cls {
+  display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; padding: 18px 20px;
+  border-bottom: 1px solid var(--line); position: relative; transition: background-color 200ms ease, opacity 200ms ease;
+}
+.cls:last-child { border-bottom: 0; }
+@media (min-width: 768px) { .cls { grid-template-columns: 190px minmax(0, 1fr); gap: 24px; align-items: center; padding: 20px 30px; } }
+.cls .art { display: flex; align-items: center; justify-content: flex-end; height: 44px; direction: ltr; }
+@media (min-width: 768px) { .cls .art { justify-content: flex-start; } }
+.cls .art svg { height: auto; color: var(--line-field); transition: color 200ms ease; }
+.cls h3 { font-family: var(--font-body); font-size: 18px; font-weight: 700; color: var(--navy-900); display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.cls h3 .en { font-family: var(--font-mono); font-weight: 400; font-size: var(--text-mono); letter-spacing: 0.08em; color: var(--ink-2); direction: ltr; }
+.cls .facts { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 5px; font-size: var(--text-label); color: var(--ink-2); }
+.cls .facts .mono { direction: ltr; unicode-bidi: isolate; }
+.cls .fit-tag {
+  display: none; font-size: var(--text-caption); font-weight: 700; color: var(--success); background: var(--success-bg);
+  padding: 2px 10px; border-radius: var(--radius-pill);
+}
+.cls[data-on="true"] { background: color-mix(in srgb, var(--gold-500) 9%, var(--surface)); }
+.cls[data-on="true"]::before { content: ""; position: absolute; inset-block: 0; inset-inline-start: 0; width: 4px; background: var(--gold-500); }
+.cls[data-on="true"] .art svg { color: var(--navy-900); }
+.cls[data-on="true"] .fit-tag { display: inline-block; }
+
+.sizer-out {
+  display: flex; flex-direction: column; gap: 14px; padding: 18px 20px; background: var(--surface-tint);
+  border-top: 1px solid var(--line);
+}
+@media (min-width: 768px) { .sizer-out { flex-direction: row; align-items: center; justify-content: space-between; padding: 20px 30px; } }
+.sizer-out p { font-size: var(--text-body-s); color: var(--ink); }
+.sizer-out p b { color: var(--navy-900); }
+.sizer-note { margin-top: 14px; font-size: var(--text-caption); color: var(--ink-2); }
+
+/* ---------- Use cases ---------- */
+.uses { display: grid; gap: var(--space-4); }
+@media (min-width: 768px) { .uses { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; } }
+@media (min-width: 1024px) { .uses { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.use { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-card); padding: 22px 20px; }
+@media (min-width: 1024px) { .use { padding: 28px 24px; } }
+.use h3 { font-family: var(--font-body); font-size: 19px; font-weight: 700; color: var(--navy-900); margin: 14px 0 6px; }
+.use p { color: var(--ink-2); font-size: var(--text-body-s); line-height: 1.6; }
+.use .size { display: inline-block; margin-top: 12px; font-size: var(--text-caption); color: var(--gold-800); border: 1px solid var(--line); border-radius: var(--radius-pill); padding: 2px 10px; }
+
+/* ---------- Steps band: timing chip (same as /groups) ---------- */
+.steps .when {
+  display: inline-block; margin-top: 8px; font-size: var(--text-caption); color: var(--on-dark-3);
+  border: 1px solid var(--line-dark-strong); border-radius: var(--radius-pill); padding: 2px 10px;
+}
+
+/* ---------- Request form (pattern from /groups) ---------- */
+.quote .signup-grid { align-items: start; }
+.form .step-title {
+  display: flex; align-items: baseline; gap: 10px; font-size: var(--text-label); font-weight: 700;
+  color: var(--navy-900); padding-bottom: 10px; border-bottom: 1px solid var(--line); margin-top: 6px;
+}
+.form .step-title .n { font-family: var(--font-mono); font-weight: 500; color: var(--gold-700); font-size: var(--text-caption); direction: ltr; }
+.form .row-3 { display: grid; gap: 18px; }
+@media (min-width: 768px) { .form .row-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.field select, .field textarea { width: 100%; padding: 0 14px; }
+.field select { appearance: none; -webkit-appearance: none; padding-inline-start: 38px;
+  background-image: linear-gradient(45deg, transparent 50%, var(--ink-2) 50%), linear-gradient(135deg, var(--ink-2) 50%, transparent 50%);
+  background-position: 18px 50%, 23px 50%; background-size: 5px 5px; background-repeat: no-repeat; }
+.field textarea { padding: 12px 14px; min-height: 104px; resize: vertical; }
+.field input[type="date"] { text-align: right; }
+.seg { display: inline-flex; flex-wrap: wrap; background: var(--surface-tint); border-radius: var(--radius-control); padding: 3px; gap: 3px; }
+.seg label { position: relative; }
+.seg input { position: absolute; opacity: 0; width: 1px; height: 1px; min-height: 0; }
+.seg span {
+  display: inline-flex; align-items: center; min-height: 40px; padding: 0 16px; border-radius: 2px;
+  font-size: var(--text-body-s); color: var(--ink-2); cursor: pointer; transition: background-color 150ms ease, color 150ms ease;
+}
+.seg input:checked + span { background: var(--surface); color: var(--navy-900); font-weight: 700; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12); }
+.seg input:focus-visible + span { outline: var(--focus-width) solid var(--focus-on-light); outline-offset: var(--focus-offset); }
+.field.is-off { display: none; }
+
+/* Urgent: under 48 hours, the form tells the agent to call instead of waiting */
+.urgent-note {
+  display: none; gap: 10px; align-items: flex-start; padding: 12px 14px; border-radius: var(--radius-control);
+  background: color-mix(in srgb, var(--error) 9%, var(--surface)); border: 1px solid color-mix(in srgb, var(--error) 35%, var(--surface));
+  font-size: var(--text-label); color: var(--ink);
+}
+.urgent-note.is-on { display: flex; }
+.urgent-note svg { flex: none; margin-top: 2px; }
+.urgent-note a { font-weight: 700; color: var(--error); }
+
+.summary {
+  background: var(--surface-tint); border-radius: var(--radius-control); padding: 12px 14px;
+  font-size: var(--text-label); color: var(--ink-2);
+}
+.summary b { color: var(--navy-900); }
+.summary .mono { direction: ltr; unicode-bidi: isolate; white-space: nowrap; }
+
+@media (prefers-reduced-motion: reduce) {
+  .cls, .cls .art svg, .stepper button, .seg span { transition: none; }
+}

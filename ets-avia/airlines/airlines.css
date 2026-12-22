@@ -1,0 +1,253 @@
+/*
+ * ETS AVIA: airlines directory (/airlines), "חברות תעופה".
+ * Builds on tokens.css + site.css (+ the shared inner-page block below, same as faq.css). No hard-coded hex.
+ * One idea runs the page: an agent types an airline and learns in one line how to book it,
+ * in AVIA NET by themselves, in AVIA NET via NDC, or through the desk.
+ */
+
+/* ---------- Shared with the other inner pages ---------- */
+.crumbs { padding-top: 18px; font-size: var(--text-caption); color: var(--on-dark-3); }
+.crumbs ol { display: flex; flex-wrap: wrap; gap: 4px 8px; list-style: none; margin: 0; padding: 0; }
+.crumbs li + li::before { content: "/"; margin-inline-end: 8px; color: var(--line-dark-strong); }
+.crumbs a { color: var(--on-dark-2); display: inline-flex; min-height: var(--tap-min); align-items: center; }
+.crumbs a:hover { color: var(--gold-500); }
+.crumbs [aria-current] { display: inline-flex; min-height: var(--tap-min); align-items: center; color: var(--on-dark); }
+.pill {
+  display: inline-flex; align-items: center; gap: 8px; margin-bottom: 16px;
+  border: 1px solid var(--line-dark-strong); border-radius: var(--radius-pill);
+  padding: 6px 14px 6px 12px; font-size: var(--text-label); color: var(--on-dark);
+}
+.pill svg { flex: none; }
+section[id] { scroll-margin-top: 72px; }
+.btn-navy { background: var(--navy-900); color: var(--on-dark); }
+.btn-navy:hover { background: var(--navy-800); color: var(--on-dark); }
+.btn-outline { border: 1px solid var(--line-field); color: var(--navy-900); font-weight: 600; background: var(--surface); }
+.btn-outline:hover { border-color: var(--navy-900); color: var(--navy-900); }
+.services-wrap { padding-bottom: 8px; }
+
+/* ---------- Hero ---------- */
+.p-hero .wrap { padding-top: 0; padding-bottom: 44px; }
+@media (min-width: 1024px) { .p-hero .wrap { padding-bottom: 76px; } }
+.p-hero .hero-grid { margin-top: 18px; }
+@media (min-width: 1024px) {
+  .p-hero .hero-grid { margin-top: 36px; align-items: center; }
+  .p-hero .ways3 { grid-column: span 5; }
+}
+
+/* Search (same component as /faq) */
+.search { position: relative; max-width: 560px; margin-bottom: 14px; }
+.search label { display: block; font-size: var(--text-label); font-weight: 600; color: var(--on-dark); margin-bottom: 8px; }
+.search .box { position: relative; }
+.search svg.mag { position: absolute; inset-inline-start: 16px; top: 50%; transform: translateY(-50%); pointer-events: none; }
+.search input {
+  width: 100%; min-height: 56px; padding-inline: 48px 52px; font-size: var(--text-body);
+  border-color: var(--surface); box-shadow: 0 14px 34px rgba(0, 0, 0, 0.28);
+}
+.search input:focus-visible { outline-color: var(--focus-on-dark); }
+.search input::-webkit-search-cancel-button { display: none; }
+.search .clear {
+  position: absolute; inset-inline-end: 6px; top: 50%; transform: translateY(-50%);
+  width: var(--tap-min); height: var(--tap-min); border: 0; border-radius: var(--radius-control);
+  background: transparent; color: var(--ink-2); cursor: pointer; display: grid; place-items: center;
+}
+.search .clear:hover { color: var(--navy-900); }
+.search .clear[hidden] { display: none; }
+.search .clear:focus-visible { outline-color: var(--focus-on-light); outline-offset: -3px; }
+.hint { font-size: var(--text-caption); color: var(--on-dark-3); }
+.hint .try {
+  border: 0; background: none; padding: 0 2px; color: var(--on-dark-2); font: inherit; cursor: pointer;
+  text-decoration: underline; text-decoration-color: var(--line-dark-strong); text-underline-offset: 3px;
+  min-height: 32px;
+}
+.hint .try:hover { color: var(--gold-500); text-decoration-color: var(--gold-500); }
+
+/* Instant answer: the first match, in one line, right under the search box */
+.answer-card {
+  max-width: 560px; margin: 4px 0 14px; padding: 14px 16px; display: grid; gap: 4px;
+  background: var(--navy-800); border: 1px solid var(--line-dark-strong); border-inline-start: 3px solid var(--gold-500);
+  border-radius: var(--radius-card); color: var(--on-dark-2); font-size: var(--text-body-s);
+}
+.answer-card[hidden] { display: none; }
+.answer-card b { color: var(--on-dark); font-weight: 700; }
+.answer-card a { color: var(--gold-500); font-weight: 600; display: inline-flex; min-height: 32px; align-items: center; }
+.answer-card a:hover { color: var(--on-dark); }
+
+/* Hero picture: the three ways to book, with how many airlines each covers */
+.ways3 {
+  margin: 0; min-width: 0; background: var(--navy-950); border: 1px solid var(--line-dark-strong);
+  border-radius: var(--radius-card); box-shadow: 0 28px 60px rgba(0, 0, 0, 0.35);
+}
+.ways3-head {
+  display: flex; align-items: center; gap: 10px; padding: 12px 18px; border-bottom: 1px solid var(--line-dark-strong);
+  color: var(--on-dark-3); font-family: var(--font-mono); font-size: var(--text-mono); letter-spacing: var(--tracking-mono);
+  direction: ltr;
+}
+.ways3-head .st {
+  margin-left: auto; color: var(--navy-950); background: var(--gold-500); letter-spacing: 0.06em;
+  padding: 2px 9px; border-radius: var(--radius-pill); font-weight: 500; white-space: nowrap;
+}
+.ways3 ol { list-style: none; margin: 0; padding: 0; }
+.ways3 li + li { border-top: 1px solid var(--line-dark-strong); }
+.ways3 button {
+  width: 100%; display: grid; grid-template-columns: 12px minmax(0, 1fr) auto; gap: 14px; align-items: center;
+  padding: 15px 18px; min-height: 68px; background: transparent; border: 0; color: var(--on-dark);
+  font: inherit; text-align: start; cursor: pointer; transition: background-color 150ms ease;
+}
+@media (min-width: 768px) { .ways3 button { padding: 16px 24px; } }
+.ways3 button:hover { background: var(--navy-800); }
+.ways3 button:focus-visible { outline-color: var(--focus-on-dark); outline-offset: -3px; }
+.ways3 .sw { width: 12px; height: 12px; border-radius: var(--radius-round); }
+.ways3 .t { display: block; font-weight: 700; font-size: var(--text-body-s); }
+.ways3 .d { display: block; font-size: var(--text-caption); color: var(--on-dark-3); margin-top: 2px; line-height: 1.45; }
+.ways3 .n { font-family: var(--font-mono); font-size: 22px; color: var(--gold-500); direction: ltr; }
+.ways3-foot { padding: 12px 18px 14px; font-size: var(--text-caption); color: var(--on-dark-3); border-top: 1px solid var(--line-dark-strong); }
+@media (min-width: 768px) { .ways3-foot { padding-inline: 24px; } }
+
+/* Channel swatches: one color per way of booking, used in the hero, the badges and the legend */
+.sw.net, .badge.net { --c: var(--success); }
+.sw.ndc, .badge.ndc { --c: var(--navy-900); }
+.sw.desk, .badge.desk { --c: var(--gold-700); }
+.ways3 .sw.net { background: var(--whatsapp); }
+.ways3 .sw.ndc { background: var(--on-dark-2); }
+.ways3 .sw.desk { background: var(--gold-500); }
+
+/* ---------- Official representations ---------- */
+.gsa-grid { display: grid; gap: 12px; margin-top: 24px; list-style: none; padding: 0; }
+@media (min-width: 640px) { .gsa-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { .gsa-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 32px; } }
+.gsa-card {
+  display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 16px; align-items: center; height: 100%;
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-card);
+  padding: 18px; color: inherit; text-decoration: none; transition: border-color 150ms ease;
+}
+.gsa-card:hover { border-color: var(--gold-700); color: inherit; }
+.gsa-card .code {
+  width: 52px; height: 52px; display: grid; place-items: center; border-radius: var(--radius-card);
+  background: var(--navy-900); color: var(--gold-500); font-family: var(--font-mono); font-size: 15px; font-weight: 500; direction: ltr;
+}
+.gsa-card h3 { font-family: var(--font-body); font-size: 18px; font-weight: 700; color: var(--navy-900); direction: ltr; text-align: right; }
+.gsa-card p { font-size: var(--text-caption); color: var(--ink-2); margin-top: 2px; }
+.gsa-card .go { display: inline-block; margin-top: 6px; font-size: var(--text-label); font-weight: 600; color: var(--gold-700); }
+.gsa-card:hover .go { color: var(--gold-800); }
+.why-gsa {
+  margin-top: 20px; display: flex; gap: 12px; align-items: flex-start; max-width: 52em;
+  font-size: var(--text-body-s); color: var(--ink-2);
+}
+.why-gsa svg { flex: none; margin-top: 3px; }
+
+/* ---------- Filter bar (sticky) ---------- */
+.cats-bar {
+  position: sticky; top: 0; z-index: 5; background: var(--bg);
+  border-bottom: 1px solid var(--line); margin-top: 24px;
+}
+.cats-bar .wrap { display: flex; align-items: center; gap: 16px; }
+.cats {
+  display: flex; gap: 8px; overflow-x: auto; padding-block: 12px; margin: 0; list-style: none; padding-inline: 0;
+  scrollbar-width: none; flex: 1 1 auto; min-width: 0;
+}
+.cats::-webkit-scrollbar { display: none; }
+.fchip {
+  flex: none; display: inline-flex; align-items: center; gap: 8px; min-height: var(--tap-min); padding: 0 16px;
+  border: 1px solid var(--line-field); border-radius: var(--radius-pill); background: var(--surface);
+  color: var(--navy-900); font: 600 var(--text-label) / 1 var(--font-body); cursor: pointer; white-space: nowrap;
+  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+}
+.fchip:hover { border-color: var(--navy-900); }
+.fchip .cnt { font-family: var(--font-mono); font-size: var(--text-mono); font-weight: 400; color: var(--ink-2); }
+.fchip[aria-pressed="true"] { background: var(--navy-900); border-color: var(--navy-900); color: var(--on-dark); }
+.fchip[aria-pressed="true"] .cnt { color: var(--gold-500); }
+.fchip .sw { width: 9px; height: 9px; border-radius: var(--radius-round); background: var(--c); }
+.fchip[aria-pressed="true"] .sw.net { background: var(--whatsapp); }
+.fchip[aria-pressed="true"] .sw.ndc { background: var(--on-dark-2); }
+.fchip[aria-pressed="true"] .sw.desk { background: var(--gold-500); }
+.count { flex: none; display: none; font-size: var(--text-caption); color: var(--ink-2); }
+@media (min-width: 1024px) { .count { display: block; } }
+
+/* ---------- Directory ---------- */
+.dir-head { display: grid; gap: 10px; }
+@media (min-width: 1024px) { .dir-head { grid-template-columns: 7fr 5fr; gap: 40px; align-items: end; } }
+.demo-note {
+  font-size: var(--text-caption); color: var(--ink-2); background: var(--surface); border: 1px dashed var(--gold-700);
+  border-radius: var(--radius-card); padding: 10px 14px;
+}
+.dir { list-style: none; margin: 24px 0 0; padding: 0; border-top: 1px solid var(--line); }
+.al { border-bottom: 1px solid var(--line); }
+.al[hidden] { display: none; }
+.al-row {
+  display: grid; gap: 6px 14px; padding: 16px 4px;
+  grid-template-columns: 48px minmax(0, 1fr);
+  grid-template-areas: "code name" "code badge" ". note" ". act";
+}
+@media (min-width: 1024px) {
+  .al-row {
+    grid-template-columns: 56px minmax(0, 3fr) 160px minmax(0, 4fr) 190px; align-items: center; padding: 14px 8px;
+    grid-template-areas: "code name badge note act";
+  }
+}
+.al .code {
+  grid-area: code; width: 48px; height: 40px; display: grid; place-items: center; align-self: start;
+  border: 1px solid var(--line); border-radius: var(--radius-control); background: var(--surface);
+  font-family: var(--font-mono); font-size: var(--text-label); color: var(--navy-900); direction: ltr;
+}
+@media (min-width: 1024px) { .al .code { width: 56px; align-self: center; } }
+.al .name { grid-area: name; }
+.al .name b { display: block; font-size: 17px; font-weight: 700; color: var(--navy-900); direction: ltr; text-align: right; }
+.al .name span { font-size: var(--text-caption); color: var(--ink-2); }
+.al .name mark { background: color-mix(in srgb, var(--gold-500) 30%, transparent); color: inherit; border-radius: 2px; padding: 0 1px; }
+.al .note { grid-area: note; font-size: var(--text-label); color: var(--ink-2); line-height: 1.5; }
+.al .act { grid-area: act; }
+.al .act a { display: inline-flex; align-items: center; min-height: var(--tap-min); font-weight: 600; font-size: var(--text-label); }
+@media (min-width: 1024px) { .al .act { text-align: left; } }
+.badge {
+  grid-area: badge; justify-self: start; display: inline-flex; align-items: center; gap: 7px;
+  padding: 4px 11px; border-radius: var(--radius-pill); border: 1px solid color-mix(in srgb, var(--c) 45%, transparent);
+  background: color-mix(in srgb, var(--c) 9%, var(--surface)); color: var(--c);
+  font-size: var(--text-caption); font-weight: 600; white-space: nowrap;
+}
+.badge::before { content: ""; width: 7px; height: 7px; border-radius: var(--radius-round); background: var(--c); }
+.al .name .gsa-tag {
+  display: inline-block; margin-inline-start: 6px; padding: 1px 7px; border-radius: var(--radius-pill);
+  background: var(--navy-900); color: var(--gold-500); font-family: var(--font-mono); font-size: var(--text-mono);
+  letter-spacing: 0.06em; vertical-align: 2px; direction: ltr;
+}
+.al.flash { animation: flash 1400ms ease-out; }
+@keyframes flash {
+  0% { background: color-mix(in srgb, var(--gold-500) 16%, transparent); }
+  100% { background: transparent; }
+}
+
+/* Empty state: not finding the airline is the desk's job, not a dead end */
+.empty { margin-top: 24px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-card); padding: 28px 24px; }
+@media (min-width: 1024px) { .empty { padding: 40px; max-width: 760px; } }
+.empty h3 { font-size: var(--text-display-s); line-height: var(--lh-display-s); color: var(--navy-900); }
+.empty p { color: var(--ink-2); margin-top: 8px; }
+.empty .acts { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+.empty[hidden] { display: none; }
+
+/* ---------- Low-cost checklist ---------- */
+.checks { display: grid; gap: 12px; margin-top: 24px; list-style: none; padding: 0; counter-reset: c; }
+@media (min-width: 768px) { .checks { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; } }
+.checks li {
+  background: var(--navy-800); border: 1px solid var(--line-dark-strong); border-radius: var(--radius-card);
+  padding: 20px; color: var(--on-dark-2); font-size: var(--text-body-s); line-height: 1.6;
+}
+.checks li::before {
+  counter-increment: c; content: counter(c, decimal-leading-zero); display: block; margin-bottom: 8px;
+  font-family: var(--font-mono); font-size: var(--text-mono); color: var(--gold-500); letter-spacing: 0.06em; direction: ltr; text-align: right;
+}
+.checks h3 { font-family: var(--font-body); font-size: 18px; font-weight: 700; color: var(--on-dark); margin-bottom: 4px; }
+.checks .en { direction: ltr; unicode-bidi: isolate; }
+
+@media (prefers-reduced-motion: reduce) {
+  .ways3 button, .fchip, .gsa-card { transition: none; }
+  .al.flash { animation: none; }
+}
+@media (max-width: 1023px) { .p-hero.searching .ways3 { display: none; } }
+
+/* Phones: nine stacked cards get long. Compact rows; the whole card is the link, so the "go" line can go. */
+@media (max-width: 639px) {
+  .gsa-grid { gap: 8px; }
+  .gsa-card { padding: 12px 14px; grid-template-columns: 44px minmax(0, 1fr); gap: 12px; }
+  .gsa-card .code { width: 44px; height: 44px; font-size: var(--text-label); }
+  .gsa-card .go { display: none; }
+}

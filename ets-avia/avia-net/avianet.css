@@ -1,0 +1,115 @@
+/*
+ * ETS AVIA: AVIA NET page (/avia-net), replaces the old mailto: "התחברות למערכת".
+ * Builds on tokens.css + site.css. No hard-coded hex: every color is a token.
+ * Shared pieces (crumbs, pill) copied from groups.css so this page stands alone.
+ */
+
+/* ---------- Shared with carrier / groups ---------- */
+.crumbs { padding-top: 18px; font-size: var(--text-caption); color: var(--on-dark-3); }
+.crumbs ol { display: flex; flex-wrap: wrap; gap: 4px 8px; list-style: none; margin: 0; padding: 0; }
+.crumbs li + li::before { content: "/"; margin-inline-end: 8px; color: var(--line-dark-strong); }
+.crumbs a { color: var(--on-dark-2); display: inline-flex; min-height: var(--tap-min); align-items: center; }
+.crumbs a:hover { color: var(--gold-500); }
+.crumbs [aria-current] { display: inline-flex; min-height: var(--tap-min); align-items: center; color: var(--on-dark); }
+.pill {
+  display: inline-flex; align-items: center; gap: 8px; margin-bottom: 16px;
+  border: 1px solid var(--line-dark-strong); border-radius: var(--radius-pill);
+  padding: 6px 14px 6px 12px; font-size: var(--text-label); color: var(--on-dark);
+}
+section[id] { scroll-margin-top: 24px; }
+
+/* ---------- Hero ---------- */
+.n-hero .wrap { padding-top: 0; padding-bottom: 44px; }
+@media (min-width: 1024px) { .n-hero .wrap { padding-bottom: 76px; } }
+.n-hero .hero-grid { margin-top: 18px; }
+@media (min-width: 1024px) {
+  .n-hero .hero-grid { margin-top: 36px; align-items: center; }
+  .n-hero .screen { grid-column: span 5; }
+}
+.have { margin-top: 22px; font-size: var(--text-body-s); color: var(--on-dark-3); }
+.have a { color: var(--on-dark); text-decoration: underline; text-underline-offset: 3px; }
+.have a:hover { color: var(--gold-500); }
+
+/* Hero picture: one AVIA NET search, three sources in one result list. Shown on phones too: it is the product. */
+.screen {
+  margin: 0; min-width: 0; background: var(--surface); color: var(--ink); border-radius: var(--radius-card);
+  box-shadow: 0 28px 60px rgba(0, 0, 0, 0.35); overflow: hidden;
+}
+.screen-bar {
+  display: flex; align-items: center; gap: 8px; padding: 11px 16px;
+  background: var(--navy-950); color: var(--on-dark-3); font-size: var(--text-mono);
+}
+.screen-bar .dots { display: flex; gap: 5px; }
+.screen-bar .dots i { width: 8px; height: 8px; border-radius: var(--radius-round); background: var(--line-dark-strong); }
+.screen-bar .mono { letter-spacing: var(--tracking-mono); direction: ltr; margin-inline-start: auto; }
+.query {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; padding: 14px 16px;
+  background: var(--surface-tint); border-bottom: 1px solid var(--line); font-size: var(--text-caption); color: var(--ink-2);
+}
+.query .route { font-family: var(--font-mono); font-size: 17px; font-weight: 500; color: var(--navy-900); direction: ltr; }
+.results { overflow-x: auto; }
+.results table { width: 100%; border-collapse: collapse; font-size: var(--text-caption); }
+.results th { text-align: right; font-weight: 600; color: var(--ink-2); padding: 9px 10px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.results td { padding: 11px 10px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+.results th:first-child, .results td:first-child { padding-inline-start: 16px; }
+.results th:last-child, .results td:last-child { padding-inline-end: 16px; text-align: left; }
+.results .al { font-weight: 700; color: var(--ink); white-space: nowrap; direction: ltr; text-align: right; }
+.results .al small { display: block; font-weight: 400; color: var(--ink-2); direction: rtl; }
+.results .num { font-family: var(--font-mono); direction: ltr; white-space: nowrap; }
+.results .price { font-size: 15px; font-weight: 500; color: var(--navy-900); }
+.results .com { color: var(--success); }
+.results tr.best td { background: color-mix(in srgb, var(--gold-500) 9%, var(--surface)); }
+.src {
+  display: inline-block; font-family: var(--font-mono); font-size: var(--text-mono); letter-spacing: 0.06em;
+  padding: 2px 7px; border-radius: var(--radius-pill); border: 1px solid var(--line-field); color: var(--ink-2); white-space: nowrap; direction: ltr;
+}
+.src.lcc { border-color: var(--gold-700); color: var(--gold-800); }
+.src.ndc { border-color: var(--navy-900); color: var(--navy-900); }
+.screen-foot { padding: 11px 16px; font-size: var(--text-caption); color: var(--ink-2); display: flex; gap: 8px; align-items: flex-start; }
+.screen-foot svg { flex: none; margin-top: 2px; }
+
+/* ---------- Features: what is inside the account ---------- */
+.feat { display: grid; gap: var(--space-4); }
+@media (min-width: 768px) { .feat { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; } }
+@media (min-width: 1024px) { .feat { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.feat li { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-card); padding: 22px 20px; display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 4px 16px; align-content: start; }
+@media (min-width: 1024px) { .feat li { padding: 28px 24px; } }
+.feat .ic { grid-row: span 2; width: 40px; height: 40px; border-radius: var(--radius-round); background: var(--navy-900); display: grid; place-items: center; }
+.feat h3 { font-family: var(--font-body); font-size: 19px; font-weight: 700; color: var(--navy-900); }
+.feat p { font-size: var(--text-body-s); line-height: 1.6; color: var(--ink-2); }
+
+/* ---------- Steps band: tags under step copy ---------- */
+.n-steps .steps li { align-items: flex-start; }
+.steps .when {
+  display: inline-block; margin-top: 8px; font-size: var(--text-caption); color: var(--on-dark-3);
+  border: 1px solid var(--line-dark-strong); border-radius: var(--radius-pill); padding: 2px 10px;
+}
+
+/* ---------- Self-service vs through the office ---------- */
+.split { display: grid; gap: 28px; }
+@media (min-width: 1024px) { .split { grid-template-columns: 4fr 8fr; gap: 40px; align-items: start; } }
+.who { display: grid; gap: var(--space-4); }
+@media (min-width: 768px) { .who { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; } }
+.who > div { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-card); padding: 22px 22px 8px; }
+.who > div.office { background: var(--surface-tint); }
+.who h3 { font-family: var(--font-body); font-size: 18px; font-weight: 700; color: var(--navy-900); display: flex; align-items: center; gap: 10px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+.who li { padding: 12px 0; border-bottom: 1px solid var(--line); font-size: var(--text-body-s); color: var(--ink); line-height: 1.5; }
+.who li:last-child { border-bottom: 0; }
+.who li small { display: block; font-size: var(--text-caption); color: var(--ink-2); margin-top: 2px; }
+
+/* ---------- Eligibility: what to have ready ---------- */
+.ready { border-top: 1px solid var(--line); }
+.ready li { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 12px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.ready svg { margin-top: 4px; }
+.ready b { display: block; color: var(--ink); font-weight: 600; }
+.ready span { font-size: var(--text-body-s); color: var(--ink-2); }
+
+/* ---------- Sign-up form additions ---------- */
+.signup .what { margin-top: 4px; }
+.signup .what li { display: flex; gap: 10px; align-items: flex-start; padding: 10px 0; border-bottom: 1px solid var(--line-dark); color: var(--on-dark-2); font-size: var(--text-body-s); }
+.signup .what li:first-child { border-top: 1px solid var(--line-dark); }
+.signup .what svg { flex: none; margin-top: 4px; }
+.signup .contact-list { margin-top: 24px; }
+.opt { font-weight: 400; color: var(--ink-2); font-size: var(--text-caption); }
+.form-done ol { margin: 12px 0 0; padding-inline-start: 20px; color: var(--ink-2); list-style: decimal; }
+.form-done ol li { padding: 3px 0; }

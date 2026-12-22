@@ -1,0 +1,781 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ETS Avia private flights page</title>
+  <meta name="claude:search" content="The ETS Avia private flights and charter page (/private-flights), in Hebrew, right to left. Business jets and full-aircraft charter, quoted by the desk on request. Navy and gold hero with a sample flight brief, an aircraft sizer that picks light, midsize, heavy jet or airliner charter from passenger count and distance, four use cases, a four-step process, a request form with an urgent-flight warning and a live summary, FAQ and links to other services. Same design tokens as the home, carrier, groups, AVIA NET, rail and lounges pages.">
+  <meta name="description" content="טיסות פרטיות וצ׳רטר לסוכני נסיעות: מטוסי מנהלים ומטוס שלם לקבוצה, בהצעת מחיר בכתב מהדסק של ETS AVIA.">
+  <link rel="canonical" href="https://www.ets-avia.com/private-flights">
+  <meta property="og:site_name" content="ETS AVIA">
+  <meta property="og:title" content="טיסות פרטיות וצ׳רטר לסוכני נסיעות | ETS AVIA">
+  <meta property="og:locale" content="he_IL">
+  <meta name="theme-color" content="#0B2436">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Suez+One&family=Assistant:wght@300;400;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="../tokens.css">
+  <link rel="stylesheet" href="../site.css">
+  <link rel="stylesheet" href="private.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      { "@type": "BreadcrumbList", "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "ETS AVIA", "item": "https://www.ets-avia.com/" },
+        { "@type": "ListItem", "position": 2, "name": "טיסות פרטיות וצ׳רטר", "item": "https://www.ets-avia.com/private-flights" } ] },
+      { "@type": "Service", "name": "טיסות פרטיות וצ׳רטר לסוכני נסיעות", "serviceType": "Private jet and aircraft charter",
+        "audience": { "@type": "BusinessAudience", "audienceType": "סוכני נסיעות" },
+        "provider": { "@type": "TravelAgency", "name": "ETS AVIA", "url": "https://www.ets-avia.com/", "telephone": "+972-3-5269654" } }
+    ]
+  }
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">דילוג לתוכן הראשי</a>
+
+<div class="utility">
+  <div class="wrap">
+    <span class="tag mono ltr">SINCE 1994 · OPHIR GROUP</span>
+    <div class="end">
+      <span class="item">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--gold-500)" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 6v6l4 2"/><circle cx="12" cy="12" r="9"/></svg>
+        א׳–ה׳ <span class="ltr">09:00–17:00</span>
+      </span>
+      <a class="item phone" href="tel:+97235269654">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--gold-500)" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 5c0 8.3 6.7 15 15 15l2-3.2-4.3-2.4-2.3 2.3a15 15 0 0 1-5.1-5.1l2.3-2.3L9.2 5H4z"/></svg>
+        <span class="ltr">03-5269654</span>
+      </a>
+      <a class="btn btn-wa" href="#" data-todo="קישור wa.me למספר הוואטסאפ לסוכנים">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>
+        וואטסאפ
+      </a>
+    </div>
+  </div>
+</div>
+
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="ETS AVIA — עמוד הבית">ETS <b>AVIA</b></a>
+    <nav class="nav" aria-label="ראשי">
+      <ul>
+        <li><a href="/airlines">חברות תעופה</a></li>
+        <li><a href="/groups">קבוצות</a></li>
+        <li><a href="/rail">רכבות בעולם</a></li>
+        <li><a href="/private-flights" aria-current="page">טיסות פרטיות</a></li>
+        <li><a href="/lounges">טרקליני VIP</a></li>
+        <li><a href="/tours">טיולים מאורגנים</a></li>
+        <li><a href="/about">אודות</a></li>
+      </ul>
+    </nav>
+    <div class="header-cta">
+      <a class="login" href="#" data-todo="כתובת מסך הכניסה של AVIA NET">כניסה ל-AVIA NET</a>
+      <a class="btn btn-primary" href="/avia-net#signup">פתיחת חשבון סוכן</a>
+    </div>
+    <div class="header-mobile">
+      <a class="icon-btn call" href="tel:+97235269654" aria-label="התקשרו: 03-5269654">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--gold-500)" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 5c0 8.3 6.7 15 15 15l2-3.2-4.3-2.4-2.3 2.3a15 15 0 0 1-5.1-5.1l2.3-2.3L9.2 5H4z"/></svg>
+      </a>
+      <button class="icon-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="תפריט" id="menu-btn">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="menu" id="menu" hidden>
+    <nav aria-label="ראשי (נייד)">
+      <ul>
+        <li><a href="/airlines">חברות תעופה</a></li>
+        <li><a href="/groups">קבוצות</a></li>
+        <li><a href="/rail">רכבות בעולם</a></li>
+        <li><a href="/private-flights" aria-current="page">טיסות פרטיות</a></li>
+        <li><a href="/lounges">טרקליני VIP</a></li>
+        <li><a href="/tours">טיולים מאורגנים</a></li>
+        <li><a href="/about">אודות</a></li>
+      </ul>
+    </nav>
+    <div class="menu-cta">
+      <a class="btn btn-primary btn-lg" href="#quote">בקשת הצעה לטיסה פרטית</a>
+      <a class="btn btn-ghost btn-lg" href="#sizer">איזה מטוס מתאים?</a>
+    </div>
+  </div>
+</header>
+
+<!-- One silhouette, reused at four sizes. Side view, nose to the right. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="jet" viewBox="0 0 120 30">
+      <path fill="currentColor" d="M6 16c0-3 5-5 15-5h75c11 0 19 2.6 22 6-3 2.4-11 3.6-22 3.6H21C10 20.6 6 19 6 16z"/>
+      <path fill="currentColor" d="M8 12.5 3 1h8l13 10.5z"/>
+      <path fill="currentColor" d="M54 18.5h20l-11 9h-6z"/>
+      <rect fill="currentColor" x="18" y="7" width="17" height="5" rx="2.5"/>
+    </symbol>
+    <symbol id="liner" viewBox="0 0 120 30">
+      <path fill="currentColor" d="M4 16c0-3 5-5 14-5h80c11 0 18 2.6 21 6-3 2.4-10 3.6-21 3.6H18C9 20.6 4 19 4 16z"/>
+      <path fill="currentColor" d="M6 12.5 1 0h9l12 11.5z"/>
+      <path fill="currentColor" d="M48 18.5h24l-13 10h-7z"/>
+      <rect fill="currentColor" x="50" y="20.5" width="12" height="5" rx="2.5"/>
+    </symbol>
+  </defs>
+</svg>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero p-hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="פירורי לחם">
+        <ol>
+          <li><a href="/">ראשי</a></li>
+          <li><span aria-current="page">טיסות פרטיות וצ׳רטר</span></li>
+        </ol>
+      </nav>
+
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="pill">
+            <svg width="22" height="8" viewBox="0 0 120 30" aria-hidden="true" style="color: var(--gold-500)"><use href="#jet"/></svg>
+            טיסות פרטיות וצ׳רטר
+          </span>
+          <h1 id="hero-title">מטוס שלם ללקוח שלכם, <em>בלוח הזמנים שלו</em></h1>
+          <p class="lead">ממטוס מנהלים לארבעה נוסעים ועד מטוס נוסעים לקבוצה שלמה.<span class="more"> מספרים לנו כמה ולאן, והדסק חוזר עם מטוסים זמינים ומחיר בכתב.</span></p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="#quote">בקשת הצעה</a>
+            <a class="btn btn-ghost btn-lg" href="#sizer">איזה מטוס מתאים?</a>
+          </div>
+          <p class="assure">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--whatsapp)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            טיסה בעוד פחות מ־48 שעות? <a class="assure-link" href="tel:+97235269654">התקשרו ישר לדסק</a>
+          </p>
+        </div>
+
+        <!-- The picture: the brief the desk sends back. The departure line belongs to the client. -->
+        <figure class="brief" aria-labelledby="brief-cap">
+          <div class="brief-head">
+            <span>PRIVATE FLIGHT · BRIEF</span>
+            <span class="st">OPTIONS READY</span>
+          </div>
+          <div class="brief-body" aria-hidden="true">
+            <div class="brief-route">
+              <div><span class="k">FROM</span><span class="code">TLV</span></div>
+              <svg width="40" height="14" viewBox="0 0 40 14" fill="none" stroke="var(--line-dark-strong)" stroke-width="1.5" stroke-dasharray="3 3"><path d="M0 7h34"/><path d="M30 2l6 5-6 5" stroke-dasharray="0"/></svg>
+              <div><span class="k">TO</span><span class="code">NCE</span></div>
+            </div>
+            <svg class="brief-jet" viewBox="0 0 120 30" width="200" height="50" style="color: var(--on-dark-2); max-width: 200px"><use href="#jet"/></svg>
+          </div>
+          <dl class="brief-rows" aria-hidden="true">
+            <div><dt>Aircraft</dt><dd>Midsize jet · 8 seats</dd></div>
+            <div><dt>Guests</dt><dd>6</dd></div>
+            <div><dt>Departs</dt><dd class="gold">WHEN YOUR CLIENT SAYS</dd></div>
+            <div><dt>Price</dt><dd><span class="tbd">[במחיר בהצעה בכתב]</span></dd></div>
+          </dl>
+          <figcaption class="brief-foot" id="brief-cap">דוגמה. ההצעה האמיתית מגיעה מהדסק, עם המטוסים שזמינים בתאריך ומחיר סופי.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROOF BAR ============ -->
+  <section class="proof" aria-label="טיסות פרטיות במספרים">
+    <div class="wrap">
+      <dl>
+        <div class="stat"><dt>נוסעים בטיסה</dt><dd><span class="ltr">1–180+</span></dd></div>
+        <div class="stat"><dt>מי מתמחר</dt><dd>הדסק</dd></div>
+        <div class="stat"><dt>זמן להצעה</dt><dd><span class="tbd">[שעות]</span></dd></div>
+        <div class="stat"><dt>ספק</dt><dd><span class="tbd">[AVICO? לאשר]</span></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ============ AIRCRAFT SIZER ============ -->
+  <section class="section" id="sizer" aria-labelledby="sizer-title">
+    <div class="wrap sizer-grid">
+      <div>
+        <div class="eyebrow">WHICH AIRCRAFT</div>
+        <h2 class="h2" id="sizer-title">איזה מטוס מתאים ללקוח?</h2>
+        <p class="lead">מכניסים כמה נוסעים ולאן, ורואים איזה סוג מטוס לבקש. ככה גם ההצעה מגיעה מהר יותר.</p>
+        <p class="sizer-note">טווחים משוערים לפי סוג מטוס. הדסק מאשר את המטוס בפועל לפי זמינות, מטען ותנאי השדה.</p>
+      </div>
+
+      <div class="sizer">
+        <div class="sizer-controls">
+          <div>
+            <label class="lbl" for="s-pax">כמה נוסעים?</label>
+            <div class="stepper">
+              <button type="button" data-sstep="-1" aria-label="נוסע אחד פחות">−</button>
+              <input id="s-pax" type="number" inputmode="numeric" min="1" max="400" value="6" aria-describedby="s-pax-h">
+              <button type="button" data-sstep="1" aria-label="נוסע אחד יותר">+</button>
+            </div>
+            <span class="hint" id="s-pax-h">בלי צוות. מבוגרים וילדים יחד.</span>
+          </div>
+          <fieldset>
+            <legend>לאן?</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="s-dist" value="1" checked><span>קרוב: קפריסין, יוון, טורקיה</span></label>
+              <label class="chip"><input type="radio" name="s-dist" value="2"><span>אירופה</span></label>
+              <label class="chip"><input type="radio" name="s-dist" value="3"><span>רחוק: ארה״ב, אסיה, אפריקה</span></label>
+            </div>
+          </fieldset>
+        </div>
+
+        <ul class="classes" id="classes" data-picked="true">
+          <li class="cls" data-cls="light" data-on="false">
+            <div class="art"><svg width="72" height="18" viewBox="0 0 120 30" aria-hidden="true"><use href="#jet"/></svg></div>
+            <div>
+              <h3>מטוס מנהלים קל <span class="en">LIGHT JET</span> <span class="fit-tag">מתאים</span></h3>
+              <div class="facts"><span>עד <span class="mono">7</span> נוסעים</span><span>עד כ־<span class="mono">3.5</span> שעות טיסה</span><span>מטען מוגבל</span></div>
+            </div>
+          </li>
+          <li class="cls" data-cls="mid" data-on="false">
+            <div class="art"><svg width="100" height="25" viewBox="0 0 120 30" aria-hidden="true"><use href="#jet"/></svg></div>
+            <div>
+              <h3>מטוס מנהלים בינוני <span class="en">MIDSIZE JET</span> <span class="fit-tag">מתאים</span></h3>
+              <div class="facts"><span>עד <span class="mono">9</span> נוסעים</span><span>רוב אירופה בלי עצירה</span><span>עמידה בתא</span></div>
+            </div>
+          </li>
+          <li class="cls" data-cls="heavy" data-on="false">
+            <div class="art"><svg width="136" height="34" viewBox="0 0 120 30" aria-hidden="true"><use href="#jet"/></svg></div>
+            <div>
+              <h3>מטוס מנהלים גדול <span class="en">HEAVY JET</span> <span class="fit-tag">מתאים</span></h3>
+              <div class="facts"><span>עד <span class="mono">16</span> נוסעים</span><span>טיסות בין־יבשתיות</span><span>מיטות ומטבח</span></div>
+            </div>
+          </li>
+          <li class="cls" data-cls="liner" data-on="false">
+            <div class="art"><svg width="186" height="46" viewBox="0 0 120 30" aria-hidden="true"><use href="#liner"/></svg></div>
+            <div>
+              <h3>מטוס נוסעים בצ׳רטר <span class="en">AIRLINER CHARTER</span> <span class="fit-tag">מתאים</span></h3>
+              <div class="facts"><span>מ־<span class="mono">17</span> ועד <span class="mono">180+</span> נוסעים</span><span>קבוצות, משלחות, פינוי</span></div>
+            </div>
+          </li>
+        </ul>
+
+        <div class="sizer-out">
+          <p id="s-out" aria-live="polite"></p>
+          <a class="btn btn-navy" href="#quote" id="s-go">לבקשת הצעה עם הנתונים</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ USE CASES ============ -->
+  <section class="section" aria-labelledby="uses-title">
+    <div class="wrap">
+      <div class="intro">
+        <div class="eyebrow">WHEN TO OFFER IT</div>
+        <h2 class="h2" id="uses-title">מתי לקוח צריך מטוס משלו</h2>
+        <p class="lead">ארבעה מקרים שבהם טיסה סדירה לא עונה, וטיסה פרטית כן.</p>
+      </div>
+      <ul class="uses">
+        <li class="use">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--gold-700)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="1.5"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18"/></svg>
+          <h3>מנהלים ופגישות</h3>
+          <p>שתי ערים ביום אחד וחזרה הביתה בלילה. בלי קונקשן ובלי תור בביטחון.</p>
+          <span class="size">לרוב: מטוס קל או בינוני</span>
+        </li>
+        <li class="use">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--gold-700)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></svg>
+          <h3>חתונה או אירוע בחו״ל</h3>
+          <p>כל האורחים באותו מטוס, באותה שעה, ליעד שאין אליו טיסה ישירה.</p>
+          <span class="size">לרוב: מטוס נוסעים בצ׳רטר</span>
+        </li>
+        <li class="use">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--gold-700)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18M5.6 5.6c3.5 3.5 9.3 3.5 12.8 0M5.6 18.4c3.5-3.5 9.3-3.5 12.8 0"/></svg>
+          <h3>משלחת או קבוצת ספורט</h3>
+          <p>ציוד, לוח זמנים של משחקים, וחזרה מיד אחרי. מטען חריג נסגר מראש.</p>
+          <span class="size">לרוב: גדול או צ׳רטר</span>
+        </li>
+        <li class="use">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--gold-700)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2 20h20L12 3z"/><path d="M12 10v4M12 17.5v.01"/></svg>
+          <h3>פינוי וטיסה דחופה</h3>
+          <p>כשאין טיסות סדירות או שהן מלאות. כאן מתקשרים, לא ממלאים טופס.</p>
+          <span class="size">כל גודל, לפי זמינות</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ HOW IT WORKS ============ -->
+  <section class="section" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <div class="eyebrow">FROM REQUEST TO TAKE-OFF</div>
+          <h2 class="h2" id="how-title">ארבעה צעדים, ואתם מול הלקוח לכל אורך הדרך</h2>
+          <p class="lead">הלקוח שלכם. אנחנו מתמחרים, מזמינים ומלווים, ואתם מציגים לו את ההצעה.</p>
+          <div class="band-cta">
+            <a class="btn btn-primary" href="#quote">לבקשת הצעה</a>
+          </div>
+        </div>
+        <ol class="steps">
+          <li>
+            <span class="n">01</span>
+            <div>
+              <h3>שולחים בקשה</h3>
+              <p>מסלול, תאריך, כמה נוסעים ומה חשוב ללקוח. בטופס למטה או בטלפון.</p>
+              <span class="when">2 דקות</span>
+            </div>
+          </li>
+          <li>
+            <span class="n">02</span>
+            <div>
+              <h3>מקבלים אפשרויות ומחיר בכתב</h3>
+              <p>כמה מטוסים זמינים, עם מחיר סופי לכל אחד ומה כלול בו.</p>
+              <span class="when"><span class="tbd">[זמן תגובה]</span></span>
+            </div>
+          </li>
+          <li>
+            <span class="n">03</span>
+            <div>
+              <h3>הלקוח בוחר, ואתם מאשרים</h3>
+              <p><span class="tbd">[להשלים: איך משלמים, מקדמה, ותוקף ההצעה]</span></p>
+            </div>
+          </li>
+          <li>
+            <span class="n">04</span>
+            <div>
+              <h3>טסים</h3>
+              <p>הלקוח מקבל פרטי טיסה ושעת הגעה לטרמינל. <span class="tbd">[להשלים: באיזה טרמינל בנתב״ג יוצאות טיסות פרטיות]</span></p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REQUEST FORM ============ -->
+  <section class="signup dark quote" id="quote" aria-labelledby="quote-title">
+    <div class="wrap signup-grid">
+      <div class="quote-aside">
+        <div class="eyebrow">PRIVATE FLIGHT REQUEST</div>
+        <h2 class="h2" id="quote-title">בקשת הצעה לטיסה פרטית</h2>
+        <p class="lead">לא בטוחים בכל הפרטים? כתבו מה שידוע, והדסק ישלים איתכם בטלפון.</p>
+        <ul class="contact-list">
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--gold-500)" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 5c0 8.3 6.7 15 15 15l2-3.2-4.3-2.4-2.3 2.3a15 15 0 0 1-5.1-5.1l2.3-2.3L9.2 5H4z"/></svg>
+            <span>דחוף? <a href="tel:+97235269654" class="ltr">03-5269654</a></span>
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--gold-500)" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="m3 7 9 6 9-6"/></svg>
+            <span>או במייל: <a href="mailto:res1@ets-avia.com" class="ltr">res1@ets-avia.com</a></span>
+          </li>
+        </ul>
+      </div>
+
+      <form class="form" id="quote-form" action="#" method="post" novalidate>
+        <div class="fields">
+
+          <div class="step-title"><span class="n">01</span> הטיסה</div>
+
+          <div class="seg" role="radiogroup" aria-label="סוג הטיסה">
+            <label><input type="radio" name="trip" value="ow" checked><span>כיוון אחד</span></label>
+            <label><input type="radio" name="trip" value="rt"><span>הלוך־חזור</span></label>
+            <label><input type="radio" name="trip" value="multi"><span>כמה עצירות</span></label>
+          </div>
+
+          <div class="row">
+            <div class="field">
+              <label for="f-from">מאיפה <span class="req" aria-hidden="true">*</span></label>
+              <input id="f-from" name="from" type="text" value="תל אביב (TLV)" required aria-describedby="e-from">
+              <span class="err" id="e-from" hidden>נא למלא נקודת יציאה</span>
+            </div>
+            <div class="field">
+              <label for="f-to">לאן <span class="req" aria-hidden="true">*</span></label>
+              <input id="f-to" name="to" type="text" placeholder="עיר או שדה, למשל: ניס" required aria-describedby="h-to e-to">
+              <span class="hint" id="h-to" hidden>היעד הראשון. את שאר העצירות כתבו בהערות.</span>
+              <span class="err" id="e-to" hidden>נא למלא יעד</span>
+            </div>
+          </div>
+
+          <div class="row-3">
+            <div class="field">
+              <label for="f-out">יציאה <span class="req" aria-hidden="true">*</span></label>
+              <input id="f-out" name="out" type="date" required aria-describedby="e-out">
+              <span class="err" id="e-out" hidden>נא לבחור תאריך יציאה</span>
+            </div>
+            <div class="field is-off" id="ret-field">
+              <label for="f-ret">חזרה</label>
+              <input id="f-ret" name="ret" type="date" aria-describedby="e-ret">
+              <span class="err" id="e-ret" hidden>החזרה צריכה להיות אחרי היציאה</span>
+            </div>
+            <div class="field">
+              <label for="f-pax">נוסעים <span class="req" aria-hidden="true">*</span></label>
+              <div class="stepper">
+                <button type="button" data-step="-1" aria-label="נוסע אחד פחות">−</button>
+                <input id="f-pax" name="pax" type="number" inputmode="numeric" min="1" max="400" value="6" required aria-describedby="e-pax">
+                <button type="button" data-step="1" aria-label="נוסע אחד יותר">+</button>
+              </div>
+              <span class="err" id="e-pax" hidden>נא למלא מספר נוסעים</span>
+            </div>
+          </div>
+
+          <div class="urgent-note" id="urgent" role="alert">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--error)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3 2 20h20L12 3z"/><path d="M12 10v4M12 17.5v.01"/></svg>
+            <span>טיסה בעוד פחות מ־48 שעות. שלחו את הטופס, וגם <a href="tel:+97235269654">התקשרו ל־<span class="ltr">03-5269654</span></a> כדי שהדסק יתחיל מיד.</span>
+          </div>
+
+          <div class="row">
+            <div class="field">
+              <label for="f-cls">סוג מטוס</label>
+              <select id="f-cls" name="cls">
+                <option value="">לא בטוחים, תמליצו לנו</option>
+                <option value="light">מטוס מנהלים קל (עד 7)</option>
+                <option value="mid">מטוס מנהלים בינוני (עד 9)</option>
+                <option value="heavy">מטוס מנהלים גדול (עד 16)</option>
+                <option value="liner">מטוס נוסעים בצ׳רטר (17+)</option>
+              </select>
+            </div>
+            <fieldset>
+              <legend>מטרת הטיסה</legend>
+              <div class="chips">
+                <label class="chip"><input type="radio" name="kind" value="business" checked><span>עסקים</span></label>
+                <label class="chip"><input type="radio" name="kind" value="event"><span>אירוע</span></label>
+                <label class="chip"><input type="radio" name="kind" value="sport"><span>משלחת</span></label>
+                <label class="chip"><input type="radio" name="kind" value="urgent"><span>פינוי או דחוף</span></label>
+              </div>
+            </fieldset>
+          </div>
+
+          <div class="field">
+            <label for="f-notes">הערות</label>
+            <textarea id="f-notes" name="notes" rows="3" placeholder="עצירות נוספות, שעה רצויה, ציוד או מטען חריג, בעלי חיים, תקציב..."></textarea>
+          </div>
+
+          <div class="step-title"><span class="n">02</span> הסוכנות</div>
+
+          <div class="row">
+            <div class="field">
+              <label for="f-agency">שם הסוכנות <span class="req" aria-hidden="true">*</span></label>
+              <input id="f-agency" name="agency" type="text" autocomplete="organization" placeholder="למשל: נסיעות הגליל" required aria-describedby="e-agency">
+              <span class="err" id="e-agency" hidden>נא למלא את שם הסוכנות</span>
+            </div>
+            <div class="field">
+              <label for="f-name">איש קשר <span class="req" aria-hidden="true">*</span></label>
+              <input id="f-name" name="name" type="text" autocomplete="name" placeholder="שם מלא" required aria-describedby="e-name">
+              <span class="err" id="e-name" hidden>נא למלא שם איש קשר</span>
+            </div>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="f-phone">טלפון <span class="req" aria-hidden="true">*</span></label>
+              <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" required aria-describedby="h-phone e-phone">
+              <span class="hint" id="h-phone">בטיסות פרטיות הדסק בדרך כלל חוזר בטלפון</span>
+              <span class="err" id="e-phone" hidden>נא למלא מספר טלפון תקין</span>
+            </div>
+            <div class="field">
+              <label for="f-email">אימייל <span class="req" aria-hidden="true">*</span></label>
+              <input id="f-email" name="email" type="email" inputmode="email" autocomplete="email" dir="ltr" required aria-describedby="e-email">
+              <span class="err" id="e-email" hidden>נא למלא כתובת אימייל תקינה</span>
+            </div>
+          </div>
+
+          <p class="summary" id="summary" aria-live="polite"></p>
+
+          <div class="form-actions">
+            <button class="btn btn-primary btn-lg" type="submit">שליחת הבקשה</button>
+            <span class="note">הצעה בכתב תוך <span class="tbd">[זמן תגובה]</span></span>
+          </div>
+          <p class="legal">השליחה מהווה הסכמה ל<a href="/privacy">מדיניות הפרטיות</a>. הפרטים משמשים רק להכנת ההצעה.</p>
+        </div>
+
+        <div class="form-done" role="status" tabindex="-1">
+          <h3>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            הבקשה התקבלה
+          </h3>
+          <p id="done-text">הדסק יחזור אליכם עם אפשרויות ומחיר. דחוף? <a href="tel:+97235269654" class="ltr">03-5269654</a></p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap faq-grid">
+      <div>
+        <div class="eyebrow">PRIVATE FLIGHTS · FAQ</div>
+        <h2 class="h2" id="faq-title">מה סוכנים שואלים על טיסות פרטיות</h2>
+        <p class="lead">לא מצאתם? <a href="tel:+97235269654" class="ltr">03-5269654</a></p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>אפשר להזמין את זה ב-AVIA NET?</summary>
+          <p class="answer">לא. כל טיסה פרטית מתומחרת בנפרד לפי מטוס, מסלול ותאריך, ולכן היא עוברת דרך הדסק. ממלאים את <a href="#quote">הטופס</a> או מתקשרים.</p>
+        </details>
+        <details>
+          <summary>כמה זמן מראש צריך להזמין?</summary>
+          <p class="answer">ככל שמוקדם יותר, יש יותר מטוסים לבחור מהם. גם טיסה לאותו שבוע אפשרית לפי זמינות. <span class="tbd">[להשלים: מה הדסק יכול להבטיח בפחות מ־48 שעות]</span></p>
+        </details>
+        <details>
+          <summary>המחיר בהצעה סופי?</summary>
+          <p class="answer"><span class="tbd">[להשלים: מה כלול (מיסי שדה, צוות, קייטרינג) ומה יכול להשתנות, ולכמה זמן ההצעה תקפה]</span></p>
+        </details>
+        <details>
+          <summary>יש מחיר זול יותר לטיסה בכיוון אחד?</summary>
+          <p class="answer">לפעמים יש מטוס שחוזר ריק מיעד מסוים (Empty Leg), והוא נמכר במחיר נמוך יותר. <span class="tbd">[להשלים: האם הדסק מציע טיסות כאלה ואיך מקבלים עליהן עדכון]</span></p>
+        </details>
+        <details>
+          <summary>כמה עמלה יש על טיסה פרטית?</summary>
+          <p class="answer"><span class="tbd">[להשלים: אחוז או סכום, ואם הסוכן מוסיף מרווח בעצמו]</span></p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ OTHER SERVICES ============ -->
+  <section class="section services-wrap" aria-labelledby="more-title">
+    <div class="wrap">
+      <div class="eyebrow">MORE FROM ETS AVIA</div>
+      <h2 class="h2" id="more-title">עוד דברים שאפשר להזמין אצלנו</h2>
+      <div class="services">
+        <a class="service" href="/groups">
+          <h3>קבוצות בלואו־קוסט</h3>
+          <p>מ-10 נוסעים, הצעה בכתב מחברת התעופה.</p>
+          <span class="go">לעמוד הקבוצות ←</span>
+        </a>
+        <a class="service" href="/lounges">
+          <h3>טרקליני VIP</h3>
+          <p>LoungePass ב-AVIA NET, עד 24 שעות לפני הטיסה.</p>
+          <span class="go">לטרקלינים ←</span>
+        </a>
+        <a class="service" href="/rail">
+          <h3>רכבות בעולם</h3>
+          <p>אירופה ב-AVIA NET, יפן וארה״ב דרך הצוות.</p>
+          <span class="go">לעמוד הרכבות ←</span>
+        </a>
+        <a class="service" href="/tours">
+          <h3>טיולים מאורגנים</h3>
+          <p>Globus, Cosmos ו-Avalon.</p>
+          <span class="go">לטיולים ←</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer" style="margin-top: 72px;">
+  <div class="wrap sitemap">
+    <div class="brandcol">
+      <a class="logo" href="/" aria-label="ETS AVIA — עמוד הבית">ETS <b>AVIA</b></a>
+      <p>מרכז הזמנות טיסות לסוכני נסיעות בלבד. נציגים רשמיים בישראל של תשע חברות תעופה, ו-AVIA NET לכל השאר.</p>
+      <address>
+        <span>בנק ישראל 20, תל אביב</span>
+        <a href="tel:+97235269654" class="ltr" style="align-self: flex-start;">03-5269654</a>
+        <a href="mailto:res1@ets-avia.com" class="ltr" style="align-self: flex-start;">res1@ets-avia.com</a>
+      </address>
+    </div>
+    <details class="col" data-desktop-open>
+      <summary>מערכת והזמנות</summary>
+      <ul>
+        <li><a class="strong" href="/avia-net#signup">פתיחת חשבון סוכן</a></li>
+        <li><a href="#" data-todo="כתובת מסך הכניסה של AVIA NET">כניסה ל-AVIA NET</a></li>
+        <li><a href="/groups">קבוצות בלואו־קוסט</a></li>
+        <li><a href="/faq">שאלות נפוצות</a></li>
+      </ul>
+    </details>
+    <details class="col" data-desktop-open>
+      <summary>נציגויות רשמיות</summary>
+      <ul class="en">
+        <li><a href="/vietjet-vietnam">Vietjet</a></li>
+        <li><a href="/thai-vietjet">Thai Vietjet</a></li>
+        <li><a href="/cebupacific">Cebu Pacific</a></li>
+        <li><a href="/china-eastern">China Eastern</a></li>
+        <li><a href="/shanghai-airlines">Shanghai Airlines</a></li>
+        <li><a href="/spicejet">SpiceJet</a></li>
+        <li><a href="/airniugini">Air Niugini</a></li>
+        <li><a href="/buddah-air">Buddha Air</a></li>
+        <li><a href="/cemair">CemAir</a></li>
+      </ul>
+    </details>
+    <details class="col" open data-desktop-open>
+      <summary>שירותים</summary>
+      <ul>
+        <li><a href="/rail">רכבות בעולם</a></li>
+        <li><a href="/private-flights" aria-current="page">טיסות פרטיות</a></li>
+        <li><a href="/lounges">טרקליני VIP</a></li>
+        <li><a href="/tours">טיולים מאורגנים</a></li>
+      </ul>
+    </details>
+    <details class="col" data-desktop-open>
+      <summary>החברה</summary>
+      <ul>
+        <li><a href="/about">אודות</a></li>
+        <li><a href="/about#desks">למי פונים — דסקים ושלוחות</a></li>
+        <li><a href="/newsletter">ניוזלטר לסוכנים</a></li>
+      </ul>
+    </details>
+  </div>
+  <div class="legalbar">
+    <div class="wrap">
+      <span>© 2026 אי.טי.אס אויה 3000 בע״מ · מקבוצת אופיר</span>
+      <span>האתר מיועד לסוכני נסיעות מורשים. נוסעים פרטיים — דרך סוכן הנסיעות שלכם.</span>
+      <nav aria-label="משפטי">
+        <ul>
+          <li><a href="/accessibility">הצהרת נגישות</a></li>
+          <li><a href="/privacy">מדיניות פרטיות</a></li>
+          <li><a href="/terms">תנאי שימוש</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<div class="dock" aria-label="יצירת קשר מהירה">
+  <a class="btn call" href="tel:+97235269654">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--gold-500)" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 5c0 8.3 6.7 15 15 15l2-3.2-4.3-2.4-2.3 2.3a15 15 0 0 1-5.1-5.1l2.3-2.3L9.2 5H4z"/></svg>
+    התקשרו
+  </a>
+  <a class="btn wa" href="#" data-todo="קישור wa.me למספר הוואטסאפ לסוכנים">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>
+    וואטסאפ
+  </a>
+</div>
+
+<script>
+{
+  // Mobile menu (same as the other pages)
+  const btn = document.getElementById('menu-btn');
+  const menu = document.getElementById('menu');
+  const path = btn.querySelector('path');
+  const setMenu = (open) => {
+    btn.setAttribute('aria-expanded', String(open));
+    btn.setAttribute('aria-label', open ? 'סגירת התפריט' : 'תפריט');
+    menu.hidden = !open;
+    path.setAttribute('d', open ? 'M6 6l12 12M18 6L6 18' : 'M3 6h18M3 12h18M3 18h18');
+  };
+  btn.addEventListener('click', () => setMenu(menu.hidden));
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !menu.hidden) { setMenu(false); btn.focus(); } });
+  menu.addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
+
+  // Footer columns: open on desktop
+  const mq = window.matchMedia('(min-width: 1024px)');
+  const cols = document.querySelectorAll('[data-desktop-open]');
+  const sync = () => { if (mq.matches) cols.forEach((c) => { c.open = true; }); };
+  sync();
+  mq.addEventListener ? mq.addEventListener('change', sync) : mq.addListener(sync);
+
+  // ---------- Aircraft sizer ----------
+  // Indicative: the smallest class that seats everyone AND reaches the distance band.
+  const CLASSES = [
+    { id: 'light', name: 'מטוס מנהלים קל', seats: 7, reach: 1 },
+    { id: 'mid', name: 'מטוס מנהלים בינוני', seats: 9, reach: 2 },
+    { id: 'heavy', name: 'מטוס מנהלים גדול', seats: 16, reach: 3 },
+    { id: 'liner', name: 'מטוס נוסעים בצ׳רטר', seats: 400, reach: 3 }
+  ];
+  const sPax = document.getElementById('s-pax');
+  const sOut = document.getElementById('s-out');
+  const rows = document.querySelectorAll('.cls');
+  let picked = CLASSES[0];
+  const clampPax = (v, min) => Math.max(min, Math.min(400, parseInt(v, 10) || min));
+  function size() {
+    const n = clampPax(sPax.value, 1);
+    const d = Number(document.querySelector('input[name="s-dist"]:checked').value);
+    picked = CLASSES.find((c) => n <= c.seats && d <= c.reach) || CLASSES[3];
+    rows.forEach((r) => { r.dataset.on = String(r.dataset.cls === picked.id); });
+    sOut.innerHTML = 'ל־<b>' + n + ' נוסעים</b> כדאי לבקש <b>' + picked.name + '</b>.';
+  }
+  document.querySelectorAll('[data-sstep]').forEach((b) => b.addEventListener('click', () => {
+    sPax.value = clampPax(sPax.value, 1) + Number(b.dataset.sstep);
+    sPax.value = clampPax(sPax.value, 1);
+    size();
+  }));
+  sPax.addEventListener('input', size);
+  sPax.addEventListener('change', () => { sPax.value = clampPax(sPax.value, 1); size(); });
+  document.querySelectorAll('input[name="s-dist"]').forEach((r) => r.addEventListener('change', size));
+  size();
+
+  // ---------- Request form ----------
+  const form = document.getElementById('quote-form');
+  const el = (n) => form.elements[n];
+  const out = el('out'), ret = el('ret'), pax = el('pax');
+  const retField = document.getElementById('ret-field');
+  const toHint = document.getElementById('h-to');
+  const urgent = document.getElementById('urgent');
+
+  // Sizer → form: carry the passenger count and the class across
+  document.getElementById('s-go').addEventListener('click', () => {
+    pax.value = clampPax(sPax.value, 1);
+    el('cls').value = picked.id;
+    summarize();
+  });
+
+  // No dates in the past
+  const today = new Date(); today.setMinutes(today.getMinutes() - today.getTimezoneOffset());
+  const iso = today.toISOString().slice(0, 10);
+  out.min = iso; ret.min = iso;
+
+  const trip = () => form.querySelector('input[name="trip"]:checked').value;
+  form.querySelectorAll('input[name="trip"]').forEach((r) => r.addEventListener('change', () => {
+    retField.classList.toggle('is-off', trip() !== 'rt');
+    toHint.hidden = trip() !== 'multi';
+    if (trip() !== 'rt') { ret.value = ''; ret.setAttribute('aria-invalid', 'false'); document.getElementById('e-ret').hidden = true; }
+    summarize();
+  }));
+
+  // Under 48 hours: tell the agent to call as well
+  function checkUrgent() {
+    if (!out.value) { urgent.classList.remove('is-on'); return; }
+    const hours = (new Date(out.value + 'T23:59') - Date.now()) / 3600e3;
+    urgent.classList.toggle('is-on', hours <= 48);
+  }
+  out.addEventListener('change', () => { ret.min = out.value || iso; checkUrgent(); });
+
+  form.querySelectorAll('[data-step]').forEach((b) => b.addEventListener('click', () => {
+    pax.value = clampPax(clampPax(pax.value, 1) + Number(b.dataset.step), 1);
+    validate('pax');
+    summarize();
+  }));
+
+  const checks = {
+    from: (v) => v.trim().length > 1,
+    to: (v) => v.trim().length > 1,
+    out: (v) => v !== '',
+    ret: (v) => trip() !== 'rt' || v === '' || (out.value !== '' && v > out.value),
+    pax: (v) => parseInt(v, 10) >= 1,
+    agency: (v) => v.trim().length > 1,
+    name: (v) => v.trim().length > 1,
+    phone: (v) => v.replace(/[^\d]/g, '').length >= 9,
+    email: (v) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim())
+  };
+  function validate(n) {
+    const input = el(n);
+    const ok = checks[n](input.value);
+    input.setAttribute('aria-invalid', ok ? 'false' : 'true');
+    document.getElementById('e-' + n).hidden = ok;
+    return ok;
+  }
+  Object.keys(checks).forEach((n) => {
+    const input = el(n);
+    input.addEventListener('blur', () => { if (input.value) validate(n); });
+    input.addEventListener('input', () => { if (input.getAttribute('aria-invalid') === 'true') validate(n); });
+  });
+
+  // Live summary: one line, the way the desk will read it
+  const fmt = (d) => d ? d.split('-').reverse().join('.') : '';
+  const summary = document.getElementById('summary');
+  const TRIP = { ow: 'כיוון אחד', rt: 'הלוך־חזור', multi: 'כמה עצירות' };
+  function summarize() {
+    const to = el('to').value.trim().replace(/[<>&]/g, '');
+    const cls = el('cls');
+    const c = cls.value === '' ? 'מטוס לפי המלצתכם' : cls.options[cls.selectedIndex].text.replace(/\s*\(.*\)$/, '');
+    const dates = out.value ? fmt(out.value) + (trip() === 'rt' && ret.value ? ' – ' + fmt(ret.value) : '') : '';
+    if (!to && !out.value) { summary.innerHTML = 'הבקשה שלכם תופיע כאן בשורה אחת, כפי שהדסק יקבל אותה.'; return; }
+    summary.innerHTML = '<b>' + (parseInt(pax.value, 10) || '?') + ' נוסעים</b> · ' +
+      (to ? 'ל' + to : 'יעד חסר') + ' · ' + TRIP[trip()] +
+      (dates ? ' · <span class="mono">' + dates + '</span>' : '') + ' · ' + c;
+  }
+  form.addEventListener('input', summarize);
+  form.addEventListener('change', summarize);
+  summarize();
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    let first = null;
+    Object.keys(checks).forEach((n) => { if (!validate(n) && !first) first = el(n); });
+    if (first) { first.focus(); return; }
+    form.classList.add('is-done');
+    form.querySelector('.form-done').focus();
+  });
+}
+</script>
+</body>
+</html>
