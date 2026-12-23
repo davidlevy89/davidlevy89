@@ -114,7 +114,7 @@ section[id] { scroll-margin-top: 72px; }
 /* ---------- Official representations ---------- */
 .gsa-grid { display: grid; gap: 12px; margin-top: 24px; list-style: none; padding: 0; }
 @media (min-width: 640px) { .gsa-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (min-width: 1024px) { .gsa-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 32px; } }
+@media (min-width: 1024px) { .gsa-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 32px; } }
 .gsa-card {
   display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 16px; align-items: center; height: 100%;
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-card);

@@ -108,6 +108,7 @@ section[id] { scroll-margin-top: 24px; }
 .carrier-list a:hover { border-color: var(--gold-700); color: inherit; }
 .carrier-list b { font-family: var(--font-mono); font-weight: 500; color: var(--navy-900); direction: ltr; text-align: right; }
 .carrier-list span { font-size: var(--text-caption); color: var(--ink-2); }
+.carrier-list li:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .carrier-list .more { background: var(--surface-tint); border-style: dashed; border-color: var(--line-field); }
 .carrier-list .more b { font-family: var(--font-body); font-weight: 700; direction: rtl; }
 

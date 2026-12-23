@@ -13,7 +13,8 @@ from pathlib import Path
 SITE = Path(__file__).resolve().parent.parent
 PAGES = [
     ("home", "", "עמוד הבית"), ("airlines", "airlines", "חברות תעופה"),
-    ("vietjet-vietnam", "vietjet-vietnam", "עמוד חברה (Vietjet)"), ("avia-net", "avia-net", "AVIA NET"),
+    ("vietjet-vietnam", "vietjet-vietnam", "עמוד חברה (Vietjet)"), ("euroairlines", "euroairlines", "Euroairlines"),
+    ("avia-net", "avia-net", "AVIA NET"),
     ("groups", "groups", "קבוצות"), ("rail", "rail", "רכבות בעולם"),
     ("private-flights", "private-flights", "טיסות פרטיות"), ("lounges", "lounges", "טרקליני VIP"),
     ("tours", "tours", "טיולים מאורגנים"), ("about", "about", "אודות"),
@@ -34,7 +35,7 @@ def link(m):
 def main(out):
     p = out / "p"
     p.mkdir(parents=True, exist_ok=True)
-    for css in [SITE / "tokens.css", SITE / "site.css", *SITE.glob("*/*.css")]:
+    for css in [*SITE.glob("*.css"), *SITE.glob("*/*.css")]:
         shutil.copy(css, p / css.name)
     shutil.copy(SITE / "tools/nav.js", p / "nav.js")
     for pid, path, _ in PAGES:
