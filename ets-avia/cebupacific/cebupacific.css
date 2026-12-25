@@ -1,0 +1,39 @@
+/*
+ * ETS AVIA: Cebu Pacific (/cebupacific). Builds on tokens.css + site.css + carrier.css. No hard-coded hex.
+ * One idea runs the page: which airport each island is flown from.
+ * Pick an island and the map and the three airport rows answer.
+ */
+@media (min-width: 1024px) {
+  .p-hero h1 { font-size: var(--text-display-l); line-height: var(--lh-display-l); }
+  .p-hero .hero-grid { align-items: center; }
+  .p-hero .map { grid-column: span 5; }
+}
+.p-hero .hero-actions { margin-top: 20px; }
+
+/* ---------- The three airports, for the picked island ---------- */
+.gates { list-style: none; margin: 22px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-block: 1px solid var(--line-dark-strong); }
+.gates li { padding: 12px 14px; color: var(--on-dark-3); }
+.gates li + li { border-inline-start: 1px solid var(--line-dark-strong); }
+.gates b { display: block; font-size: var(--text-lead); font-weight: 600; }
+.gates .yes b { color: var(--gold-500); }
+.gates .yes span { color: var(--on-dark); }
+.p-hero .pick-line { margin-top: 14px; }
+
+/* ---------- Airports on the map ---------- */
+.map .gate circle { fill: var(--navy-900); stroke: var(--on-dark-2); stroke-width: 2; }
+.map .gate text { font-weight: 500; }
+.map .gate.open circle { fill: var(--gold-500); stroke: var(--gold-500); }
+.map .gate.open text { fill: var(--gold-500); }
+
+/* ---------- Three gateways ---------- */
+.gw { display: grid; border: 1px solid var(--line); border-radius: var(--radius-card); overflow: hidden; background: var(--surface); }
+@media (min-width: 768px) { .gw { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.gw > div { padding: 28px var(--space-6); }
+@media (min-width: 1024px) { .gw > div { padding: 36px; } }
+.gw > div:last-child { border-top: 1px solid var(--line); }
+@media (min-width: 768px) { .gw > div:last-child { border-top: 0; } }
+.gw .this { background: var(--navy-900); color: var(--on-dark-2); }
+.gw .code { font-family: var(--font-mono); font-size: 52px; line-height: 1.1; color: var(--ink-2); direction: ltr; text-align: right; }
+.gw .this .code { color: var(--gold-500); }
+.gw h3 { font-size: var(--text-heading); line-height: var(--lh-heading); color: var(--navy-900); margin: 6px 0 10px; }
+.gw .this h3 { color: var(--on-dark); }
