@@ -15,6 +15,7 @@ PAGES = [
     ("home", "", "עמוד הבית"), ("airlines", "airlines", "חברות תעופה"),
     ("vietjet-vietnam", "vietjet-vietnam", "עמוד חברה (Vietjet)"), ("euroairlines", "euroairlines", "Euroairlines"),
     ("thai-vietjet", "thai-vietjet", "Thai Vietjet"), ("cebupacific", "cebupacific", "Cebu Pacific"),
+    ("spicejet", "spicejet", "SpiceJet (מושבתת)"),
     ("avia-net", "avia-net", "AVIA NET"),
     ("groups", "groups", "קבוצות"), ("rail", "rail", "רכבות בעולם"),
     ("private-flights", "private-flights", "טיסות פרטיות"), ("lounges", "lounges", "טרקליני VIP"),
